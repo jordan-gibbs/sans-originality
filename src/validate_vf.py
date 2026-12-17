@@ -16,6 +16,7 @@ import numpy as np
 import shapely as shp
 import uharfbuzz as hb
 from geometry import Trace, area
+from joins import LOWER_A, TARGETS, counter_index
 from optical import RINGS
 from spacing import clearance
 from variable import STEM, OUT, AXES, WEIGHTS
@@ -72,6 +73,42 @@ def check_terminals(glyph, glyf):
             return "bent S terminal"
 
 
+def check_joins(c, glyph, glyf, weight):
+    coords, ends, flags = glyph.getCoordinates(glyf)
+    paths = np.split(np.array(coords, dtype=float), np.array(ends[:-1]) + 1)
+    p = paths[0]
+    if c in LOWER_A:
+        i = counter_index(c) % len(paths)
+        hole = paths[i]
+        if not flags[ends[i - 1] + 1] & 1:
+            return "missing corner inside a"
+        if c != "ª" and np.ptp(hole[:4, 1]) > 2:
+            return "uneven crossbar inside a"
+        foot = 16 if c == "ª" else 45 if c == "ą" else 23
+        edges = [p[foot - 2 : foot + 1]]
+    elif c == "Q":
+        edges = [p[:11]]
+    elif c == "@":
+        if not (flags[30] & flags[32] & 1):
+            return "rounded join inside @"
+        edges = [p[30:33], p[32:36], p[73:77]]
+    elif c == "&":
+        edges = [p[7:11], p[11:16]]
+    elif c == "æ" and weight >= 800:
+        # The bottom of the opening used to meet the left edge almost vertically.
+        hole = paths[-1]
+        if hole[12, 0] - hole[8, 0] < 0.18 * np.ptp(hole[:, 0]):
+            return "pinched left counter in æ"
+        return
+    else:
+        return
+    for edge in edges:
+        dx, dy = edge[-1] - edge[0]
+        distance = (edge - edge[0]) @ [-dy, dx]
+        if np.max(np.abs(distance)) > 2.0 * np.hypot(dx, dy):
+            return "bent stem or terminal"
+
+
 def check(item):
     path, w, d, it = item
     variable = open_face(path)
@@ -88,6 +125,10 @@ def check(item):
         t = Trace(gs)
         gs[name].draw(t)
         traces.append(t)
+        if chr(c) in TARGETS:
+            problem = check_joins(chr(c), font["glyf"][name], font["glyf"], w)
+            if problem:
+                bad.append([chr(c), problem])
         if w >= 600 and chr(c) in "SsŚśŠšŞşȘș":
             problem = check_terminals(font["glyf"][name], font["glyf"])
             if problem:

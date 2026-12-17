@@ -118,11 +118,7 @@ def frame(n, title, label, pt):
     page_title = title if not label else title + "   /   " + label
     doc.bookmarkPage("sheet" + str(n))
     doc.addOutlineEntry(title + (" " + label if label else ""), "sheet" + str(n))
-    doc.setLineWidth(1.07)
-    doc.setStrokeColor(HexColor(accent))
-    for x in [inset + 6.5, inset + 10, inset + 13.5]:
-        doc.ellipse(x - 6.1, height - 35 - 8.3, x + 6.1, height - 35 + 8.3, stroke=1, fill=0)
-    text(inset + 27, 41, "Sans Originality", 17.2)
+    text(inset, 41, "Sans Originality", 17.2)
     text(width - inset, 39.3, page_title, 12.3, ink, "right")
     rule(inset, 55, width - inset, 55)
     rule(inset, 739, width - inset, 739)

@@ -12,6 +12,7 @@ from fontTools.cu2qu.cu2qu import curves_to_quadratic
 
 from geometry import area
 from heavy import refine as refine_heavy
+import joins
 
 
 class Outline:
@@ -756,11 +757,16 @@ def correct(bank, panels, weights):
         mark = list(split(bank[c]))[1]
         bank[c] = join(replacements[base] + [mark])
     refined = refine_accents(bank, masters)
+    heavy = refine_heavy(bank, masters, panels)
+    glyphs = {c: [(p, list(flags)) for p, flags in split(bank[c])] for c in joins.TARGETS}
+    joins.refine(glyphs, masters, panels)
+    bank.update({c: join(parts) for c, parts in glyphs.items()})
     return {
         "redrawn": "".join(replacements),
         "inherited": "ĞĠĢğġģ",
         "marks": marks,
         "numerators": fractions,
         "accents": refined,
-        "heavy": refine_heavy(bank, masters, panels),
+        "heavy": heavy,
+        "joins": joins.TARGETS,
     }

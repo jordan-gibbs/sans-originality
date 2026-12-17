@@ -50,7 +50,6 @@ def build():
     TARGET.mkdir(parents=True, exist_ok=True)
     for src in [
         WEB / "index.html",
-        WEB / "mark.svg",
         WEB / "proof.js",
         WEB / "proof.css",
         WEB / "specimen.png",
@@ -60,6 +59,7 @@ def build():
         FONTS / "sans-originality.css",
         FONTS / "OFL.txt",
         ROOT / "proofs" / "SansOriginality-Specimen.pdf",
+        ROOT / "proofs" / "SansOriginality-900.pdf",
         DIST / "SansOriginality.zip",
         DIST / "SansOriginality-TTF.zip",
         DIST / "SansOriginality-OTF.zip",

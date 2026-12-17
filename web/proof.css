@@ -20,7 +20,7 @@ header,nav,.home,.text-link,.pill,.intro,.tools,.tools button,#reset,.sheet-head
   display:flex;align-items:center;justify-content:space-between
 }
 header {min-height:84px;border-bottom:1px solid var(--ink)}
-.home {gap:11px;font-size:21px;font-weight:570;letter-spacing:-.045em}
+.home {font-size:21px;font-weight:570;letter-spacing:-.045em}
 nav {gap:29px}
 button svg,a svg {width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;flex:none}
 .pill {width:fit-content;font-weight:540;gap:14px;padding:12px 20px;border-radius:30px;background:var(--ink);color:var(--paper);transition:background .15s}
@@ -101,8 +101,7 @@ footer .text-link {font-size:13px}
 @media(max-width:800px) {
   .wrap {width:91%}
   header {min-height:70px}
-  .home {font-size:18px;gap:6px}
-  .home img {width:32px;height:auto}
+  .home {font-size:18px}
   nav {gap:16px}
   .pill {font-size:15px;padding:11px 15px;gap:8px}
   .inspection,.story,.download-grid {grid-template-columns:1fr;gap:24px}
@@ -117,7 +116,6 @@ footer .text-link {font-size:13px}
 }
 @media(max-width:620px) {
   .home {font-size:16px}
-  .home img {width:28px}
   nav {gap:12px}
   nav .text-link,.pill {font-size:14px}
   .pill {padding:10px 13px}
@@ -144,7 +142,7 @@ footer .text-link {font-size:13px}
   footer {margin-top:34px}
 }
 @media(max-width:365px) {
-  nav .text-link svg,.home img {display:none}
+  nav .text-link svg {display:none}
   #grid {grid-template-columns:repeat(6,minmax(0,1fr))}
   .tools {padding-right:70px}
   .intro p {font-size:17px}
