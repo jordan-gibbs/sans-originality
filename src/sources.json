@@ -1,0 +1,166 @@
+{
+  "retrieved": "2026-12-17",
+  "revision": "731277002495d04cd9790f1ae3eddd88ec55a887",
+  "families": [
+    {
+      "family": "Roboto",
+      "directory": "roboto",
+      "views": 262579271024,
+      "metadata_sha256": "6fef19da54fb62d152f0c7b21710e6849950db7ecf852ea29511c593dad462f0",
+      "ofl_sha256": "061402327a96aadb0bfb694a960ed289ecd38d383e396243831ab81feb109c41",
+      "notice": "Copyright 2011 The Roboto Project Authors (https://github.com/googlefonts/roboto-classic)",
+      "file": "Roboto[wdth,wght].ttf",
+      "ttf_sha256": "d7598e12c5dbef095ff8272cfc55da0250bd07fbdecbac8a530b9b277872a134"
+    },
+    {
+      "family": "Open Sans",
+      "directory": "opensans",
+      "views": 167509057993,
+      "metadata_sha256": "50305d75a1b32bc4b5f59a037a71b0db45be509479519f7fded5b9cfa86217e8",
+      "ofl_sha256": "fbbbcfef55318de350562559b671360de6d597112ecc5c73881b05092db89602",
+      "notice": "Copyright 2020 The Open Sans Project Authors (https://github.com/googlefonts/opensans)",
+      "file": "OpenSans[wdth,wght].ttf",
+      "ttf_sha256": "36643644f318a812aab2d2ed3bb98f8cf0872527f835fe9398d95fe6b9adb878"
+    },
+    {
+      "family": "Google Sans",
+      "directory": "googlesans",
+      "views": 128821763978,
+      "metadata_sha256": "67336c3d6079a58bd18dc191493b9fdf77a9dc3a16a58492f861844297574a96",
+      "ofl_sha256": "2b75ef20f13d83a7514aee452c4782c20cdc9ff2dee17600f44d37a06d4fb958",
+      "notice": "Copyright 2025 The Google Sans Project Authors (https://github.com/googlefonts/googlesans)",
+      "file": "GoogleSans[GRAD,opsz,wght].ttf",
+      "ttf_sha256": "d0a87d835a944b8b40d0e82a5651bb59ab97b936a2aeed5946eb57e7b2a3a90a"
+    },
+    {
+      "family": "Inter",
+      "directory": "inter",
+      "views": 92304377716,
+      "metadata_sha256": "4779e99019ec27729ee584a0ff8ba16586a363bc98fee88316d3726adaabf0a4",
+      "ofl_sha256": "5b9321a4298cfeb6b34354164a1c3afc3db114569984c502b9b35d988fd58c57",
+      "notice": "Copyright 2020 The Inter Project Authors (https://github.com/rsms/inter)",
+      "file": "Inter[opsz,wght].ttf",
+      "ttf_sha256": "29160a80ff49ddcab2c97711247e08b1fab27a484a329ce8b813d820dc559031"
+    },
+    {
+      "family": "Montserrat",
+      "directory": "montserrat",
+      "views": 52974105003,
+      "metadata_sha256": "c48dbcaee013b8f6a33e7e6a79191adbf098a36839367d9750598594ff664e5f",
+      "ofl_sha256": "8b7141c03fa4f8d44e6345d5d4931709290f0f67875e452e95ac1fd3a027802e",
+      "notice": "Copyright 2024 The Montserrat.Git Project Authors (https://github.com/JulietaUla/Montserrat.git)",
+      "file": "Montserrat[wght].ttf",
+      "ttf_sha256": "0f7b311b2f3279e4eef9b2f968bcdbab6e28f4daeb1f049f4f278a902bcd82f7"
+    },
+    {
+      "family": "Poppins",
+      "directory": "poppins",
+      "views": 47977928310,
+      "metadata_sha256": "89a0c3bd583773bd1ceefd6a41d1cdd2f791e69bc934652c9d4eefc67b59b191",
+      "ofl_sha256": "6be04893d770899a015649c7aa3b582f871b272f8747a92b78b17c3e5c8b2573",
+      "notice": "Copyright 2020 The Poppins Project Authors (https://github.com/itfoundry/Poppins)",
+      "file": "Poppins-Regular.ttf",
+      "ttf_sha256": "7e65201e9b79159e2300267cc885e16c8dcef2424cdfa09a29bfb0980a94a7ba"
+    },
+    {
+      "family": "Lato",
+      "directory": "lato",
+      "views": 32360739359,
+      "metadata_sha256": "85d1b42a51078429a73f5bf6dcdd05ec84e0550f9040609a82db2d7d3fa72022",
+      "ofl_sha256": "74ba064d03f1f1c4a952da936c3eb71866c34404916734de3cae73b34357e59e",
+      "notice": "Copyright (c) 2010-2014 by tyPoland Lukasz Dziedzic (team@latofonts.com) with Reserved Font Name \"Lato\"",
+      "file": "Lato-Regular.ttf",
+      "ttf_sha256": "d636e4683231f931eda222d588e944d082bfd3bdba02f928bee461c0f185b251"
+    },
+    {
+      "family": "Arimo",
+      "directory": "arimo",
+      "views": 17073290344,
+      "metadata_sha256": "3ea06d7e7151a1241987ffa38efa1bfa1f6e8b1f5b6a0d0af393577b53a8091c",
+      "ofl_sha256": "11cce536cd2f3864d767003af5dcd739e2e15818cf2279b6175edeadd3960992",
+      "notice": "Copyright 2026 The Arimo Project Authors (https://github.com/googlefonts/arimo)",
+      "file": "Arimo[wght].ttf",
+      "ttf_sha256": "e43898b143ec826ac8cb4034816458a7047fbe0836558de2a1f8c6223ae3e0ca"
+    },
+    {
+      "family": "Noto Sans",
+      "directory": "notosans",
+      "views": 11309455318,
+      "metadata_sha256": "9fd9566184e9833ae3a33b8950e2782a8abb1f0a9d6fb2c51b3fb615f2d78cfe",
+      "ofl_sha256": "cee9892f9f0cc8fe882c9e9537ee6a89621d86ee7ceaf70b02e2b2b1c25c061a",
+      "notice": "Copyright 2022 The Noto Project Authors (https://github.com/notofonts/latin-greek-cyrillic)",
+      "file": "NotoSans[wdth,wght].ttf",
+      "ttf_sha256": "bfb7bb691513f12e734dc346c03a03f784912432d7e3fa8e56efcf906fe86b3d"
+    },
+    {
+      "family": "DM Sans",
+      "directory": "dmsans",
+      "views": 10691225151,
+      "metadata_sha256": "55b3697a416f7d08c093918a4019a75cca7186c64bc56b1bb23e197a5d559dee",
+      "ofl_sha256": "9af36190332437f5ecd09974de43c1f7c77a310a996cdd8ceb25628b458840e1",
+      "notice": "Copyright 2014 The DM Sans Project Authors (https://github.com/googlefonts/dm-fonts)",
+      "file": "DMSans[opsz,wght].ttf",
+      "ttf_sha256": "8cd08d97e89c24d0aa92edd2f0f4c8ee6195eee9b7c9f154865a58b02f0c1c0d"
+    },
+    {
+      "family": "Raleway",
+      "directory": "raleway",
+      "views": 8861282758,
+      "metadata_sha256": "206017b9829b8f0a9aa3d2af2e8118520d8bff4930b4c834a52f057fc5965c9f",
+      "ofl_sha256": "7e946cf1171784d1015279e7dc35f827957a6b5d1f1f659ae0c98e5f5e37ed9b",
+      "notice": "Copyright 2010 The Raleway Project Authors (impallari@gmail.com), with Reserved Font Name \"Raleway\".",
+      "file": "Raleway[wght].ttf",
+      "ttf_sha256": "8bbcc3eb8275c388f4bcd998832f8a4b943eadbaf6a595205312774b5951aefb"
+    },
+    {
+      "family": "Nunito Sans",
+      "directory": "nunitosans",
+      "views": 8787626334,
+      "metadata_sha256": "b60c93a2cdadb477316d22d22c8d43fa957899a4e4fe75cbb2b9e39e03c5e96e",
+      "ofl_sha256": "efbb0c9e864cef973982d9a17567e6be5c3d1759695574586f3f18c7ecca064b",
+      "notice": "Copyright 2016 The Nunito Sans Project Authors (https://github.com/Fonthausen/NunitoSans)",
+      "file": "NunitoSans[YTLC,opsz,wdth,wght].ttf",
+      "ttf_sha256": "f934d7142fb4784bf828da485b7dcbd90c0c80d514e9d49a5da0ed3a1ae2491d"
+    },
+    {
+      "family": "Manrope",
+      "directory": "manrope",
+      "views": 6710899041,
+      "metadata_sha256": "fb204147a7c16d009d4fa53248b6075bc941d7adfa450a825bc5d4cef2f9ded9",
+      "ofl_sha256": "58172e0c0fac2cda8a37b348164bb55e44b0e69051e557e92b1d3f6910141f7b",
+      "notice": "Copyright 2018 The Manrope Project Authors (https://github.com/googlefonts/manrope)",
+      "file": "Manrope[wght].ttf",
+      "ttf_sha256": "3ae11c49db0455a3cc33e37d380f20fdb8c7f8b41dc07625c177e3d87a9d6ae6"
+    },
+    {
+      "family": "Rubik",
+      "directory": "rubik",
+      "views": 6592927947,
+      "metadata_sha256": "2e81cc9a038e89bcf9a14cd4e2d4513c1b5959e8b9189b835d4ecf4af11968a6",
+      "ofl_sha256": "472cbe7c25441df63e9c7864b43eb3c0f4b3df950c66a76224e6cfe1eae843fb",
+      "notice": "Copyright 2015 The Rubik Project Authors (https://github.com/googlefonts/rubik)",
+      "file": "Rubik[wght].ttf",
+      "ttf_sha256": "1b3a7437ba2af80e465e773ed60c5036d1ba6ace492d89046dbcf18fb31e4e88"
+    },
+    {
+      "family": "Outfit",
+      "directory": "outfit",
+      "views": 5999517778,
+      "metadata_sha256": "af6086e3842d95c9ea0bc6f19d2ec40cdddf0b4e2eab34310a155f96abe61a41",
+      "ofl_sha256": "c676351bf8576b9aba743cd5eaa8c0e7ee0d51f805d720447b4df4ddb6a2e416",
+      "notice": "Copyright 2021 The Outfit Project Authors (https://github.com/Outfitio/Outfit-Fonts)",
+      "file": "Outfit[wght].ttf",
+      "ttf_sha256": "fc7287273e66929776e2ba54f144fe699080bec29f61bf649d70d871468aeade"
+    },
+    {
+      "family": "Plus Jakarta Sans",
+      "directory": "plusjakartasans",
+      "views": 5640773595,
+      "metadata_sha256": "ad90474b0c35d40090f34ece463abef36ae5dcf188f5380ab7b785c1a0952f93",
+      "ofl_sha256": "995c7199cab65954f545996326755daee7b63cc6b42b06c13da1f9502ab08a99",
+      "notice": "Copyright 2020 The Plus Jakarta Sans Project Authors (https://github.com/tokotype/PlusJakartaSans)",
+      "file": "PlusJakartaSans[wght].ttf",
+      "ttf_sha256": "89b3fb38aa0d275d7a731d0d817a4f1622b316b4d7fbdedcf02ee9099ff68bc8"
+    }
+  ]
+}

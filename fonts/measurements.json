@@ -1,0 +1,3312 @@
+{
+  "family": "Sans Originality",
+  "axes": [
+    [
+      "wght",
+      "Weight",
+      100,
+      400,
+      900
+    ],
+    [
+      "wdth",
+      "Width",
+      80,
+      100,
+      120
+    ],
+    [
+      "ital",
+      "Italic",
+      0,
+      0,
+      1
+    ]
+  ],
+  "characters": " !\"#$%&'()*+,-./0123456789:;<=>?@ABCDEFGHIJKLMNOPQRSTUVWXYZ[\\]^_`abcdefghijklmnopqrstuvwxyz{|}~ ¡¢£¤¥¦§¨©ª«¬®¯°±²³´µ¶·¸¹º»¼½¾¿ÀÁÂÃÄÅÆÇÈÉÊËÌÍÎÏÐÑÒÓÔÕÖ×ØÙÚÛÜÝÞßàáâãäåæçèéêëìíîïðñòóôõö÷øùúûüýþÿĀāĂăĄąĆćĊċČčĎďĐđĒēĖėĘęĚěĞğĠġĢģĪīĮįİıĶķĹĺĻļĽľŁłŃńŅņŇňŌōŐőŒœŔŕŖŗŘřŚśŞşŠšŤťŪūŬŭŮůŰűŲųŴŵŶŷŸŹźŻżŽžȘșȚțˆˇ˘˙˚˛˜˝ẀẁẂẃẄẅỲỳ–—‘’‚“”„•…‹›⁄€™−",
+  "masters": [
+    {
+      "xh": 522.6040458944996,
+      "cap": 709.864501953125,
+      "italic": 0,
+      "weight": 400,
+      "members": [
+        {
+          "family": "Roboto",
+          "file": "Roboto[wdth,wght].ttf",
+          "axes": {
+            "wght": 400.0,
+            "wdth": 100.0
+          },
+          "slope": 0.0,
+          "xh": 528.3203125,
+          "cap": 710.9375
+        },
+        {
+          "family": "Open Sans",
+          "file": "OpenSans[wdth,wght].ttf",
+          "axes": {
+            "wght": 400.0,
+            "wdth": 100.0
+          },
+          "slope": 0.0,
+          "xh": 535.15625,
+          "cap": 713.8671875
+        },
+        {
+          "family": "Google Sans",
+          "file": "GoogleSans[GRAD,opsz,wght].ttf",
+          "axes": {
+            "opsz": 17.0,
+            "wght": 400.0,
+            "GRAD": 0.0
+          },
+          "slope": 0.0,
+          "xh": 526.0,
+          "cap": 716.0
+        },
+        {
+          "family": "Inter",
+          "file": "Inter[opsz,wght].ttf",
+          "axes": {
+            "opsz": 14.0,
+            "wght": 400.0
+          },
+          "slope": 0.0,
+          "xh": 545.8984375,
+          "cap": 727.5390625
+        },
+        {
+          "family": "Montserrat",
+          "file": "Montserrat[wght].ttf",
+          "axes": {
+            "wght": 400.0
+          },
+          "slope": 0.0,
+          "xh": 525.4995808885163,
+          "cap": 700.0
+        },
+        {
+          "family": "Poppins",
+          "file": "Poppins-Regular.ttf",
+          "axes": {},
+          "slope": 0.0,
+          "xh": 548.0,
+          "cap": 697.0
+        },
+        {
+          "family": "Lato",
+          "file": "Lato-Regular.ttf",
+          "axes": {},
+          "slope": 0.0,
+          "xh": 506.5,
+          "cap": 716.5
+        },
+        {
+          "family": "Arimo",
+          "file": "Arimo[wght].ttf",
+          "axes": {
+            "wght": 400.0
+          },
+          "slope": 0.0,
+          "xh": 528.3203125,
+          "cap": 687.98828125
+        },
+        {
+          "family": "Noto Sans",
+          "file": "NotoSans[wdth,wght].ttf",
+          "axes": {
+            "wght": 400.0,
+            "wdth": 100.0
+          },
+          "slope": 0.0,
+          "xh": 536.0,
+          "cap": 714.0
+        },
+        {
+          "family": "DM Sans",
+          "file": "DMSans[opsz,wght].ttf",
+          "axes": {
+            "opsz": 14.0,
+            "wght": 400.0
+          },
+          "slope": 0.0,
+          "xh": 503.5035699901139,
+          "cap": 700.0
+        },
+        {
+          "family": "Raleway",
+          "file": "Raleway[wght].ttf",
+          "axes": {
+            "wght": 400.0
+          },
+          "slope": 0.0,
+          "xh": 521.1170277693012,
+          "cap": 710.0
+        },
+        {
+          "family": "Nunito Sans",
+          "file": "NunitoSans[YTLC,opsz,wdth,wght].ttf",
+          "axes": {
+            "wght": 400.0,
+            "wdth": 100.0,
+            "opsz": 12.0,
+            "YTLC": 500.0
+          },
+          "slope": 0.0,
+          "xh": 486.3492431640625,
+          "cap": 705.0
+        },
+        {
+          "family": "Manrope",
+          "file": "Manrope[wght].ttf",
+          "axes": {
+            "wght": 400.0
+          },
+          "slope": 0.0,
+          "xh": 540.0,
+          "cap": 720.0
+        },
+        {
+          "family": "Rubik",
+          "file": "Rubik[wght].ttf",
+          "axes": {
+            "wght": 400.0
+          },
+          "slope": 0.0,
+          "xh": 520.0,
+          "cap": 700.0
+        },
+        {
+          "family": "Outfit",
+          "file": "Outfit[wght].ttf",
+          "axes": {
+            "wght": 400.0
+          },
+          "slope": 0.0,
+          "xh": 475.0,
+          "cap": 694.0
+        },
+        {
+          "family": "Plus Jakarta Sans",
+          "file": "PlusJakartaSans[wght].ttf",
+          "axes": {
+            "wght": 400.0
+          },
+          "slope": 0.0,
+          "xh": 536.0,
+          "cap": 745.0
+        }
+      ],
+      "meanSlope": 0.0,
+      "influence": {
+        "Roboto": 0.0625,
+        "Open Sans": 0.0625,
+        "Google Sans": 0.0625,
+        "Inter": 0.0625,
+        "Montserrat": 0.0625,
+        "Poppins": 0.0625,
+        "Lato": 0.0625,
+        "Arimo": 0.0625,
+        "Noto Sans": 0.0625,
+        "DM Sans": 0.0625,
+        "Raleway": 0.0625,
+        "Nunito Sans": 0.0625,
+        "Manrope": 0.0625,
+        "Rubik": 0.0625,
+        "Outfit": 0.0625,
+        "Plus Jakarta Sans": 0.0625
+      }
+    },
+    {
+      "xh": 517.925271952507,
+      "cap": 708.145751953125,
+      "italic": 0,
+      "weight": 100,
+      "members": [
+        {
+          "family": "Roboto",
+          "file": "Roboto[wdth,wght].ttf",
+          "axes": {
+            "wght": 100.0,
+            "wdth": 100.0
+          },
+          "slope": 0.0,
+          "xh": 528.3203125,
+          "cap": 710.9375
+        },
+        {
+          "family": "Open Sans",
+          "file": "OpenSans[wdth,wght].ttf",
+          "axes": {
+            "wght": 300.0,
+            "wdth": 100.0
+          },
+          "slope": 0.0,
+          "xh": 530.76171875,
+          "cap": 713.8671875
+        },
+        {
+          "family": "Google Sans",
+          "file": "GoogleSans[GRAD,opsz,wght].ttf",
+          "axes": {
+            "opsz": 17.0,
+            "wght": 400.0,
+            "GRAD": 0.0
+          },
+          "slope": 0.0,
+          "xh": 526.0,
+          "cap": 716.0
+        },
+        {
+          "family": "Inter",
+          "file": "Inter[opsz,wght].ttf",
+          "axes": {
+            "opsz": 14.0,
+            "wght": 100.0
+          },
+          "slope": 0.0,
+          "xh": 545.8984375,
+          "cap": 727.5390625
+        },
+        {
+          "family": "Montserrat",
+          "file": "Montserrat[wght].ttf",
+          "axes": {
+            "wght": 100.0
+          },
+          "slope": 0.0,
+          "xh": 517.0,
+          "cap": 700.0
+        },
+        {
+          "family": "Poppins",
+          "file": "Poppins-Thin.ttf",
+          "axes": {},
+          "slope": 0.0,
+          "xh": 540.0,
+          "cap": 704.0
+        },
+        {
+          "family": "Lato",
+          "file": "Lato-Thin.ttf",
+          "axes": {},
+          "slope": 0.0,
+          "xh": 490.0,
+          "cap": 700.0
+        },
+        {
+          "family": "Arimo",
+          "file": "Arimo[wght].ttf",
+          "axes": {
+            "wght": 400.0
+          },
+          "slope": 0.0,
+          "xh": 528.3203125,
+          "cap": 687.98828125
+        },
+        {
+          "family": "Noto Sans",
+          "file": "NotoSans[wdth,wght].ttf",
+          "axes": {
+            "wght": 100.0,
+            "wdth": 100.0
+          },
+          "slope": 0.0,
+          "xh": 528.0,
+          "cap": 714.0
+        },
+        {
+          "family": "DM Sans",
+          "file": "DMSans[opsz,wght].ttf",
+          "axes": {
+            "opsz": 14.0,
+            "wght": 100.0
+          },
+          "slope": 0.0,
+          "xh": 503.5035699901139,
+          "cap": 700.0
+        },
+        {
+          "family": "Raleway",
+          "file": "Raleway[wght].ttf",
+          "axes": {
+            "wght": 100.0
+          },
+          "slope": 0.0,
+          "xh": 519.0,
+          "cap": 710.0
+        },
+        {
+          "family": "Nunito Sans",
+          "file": "NunitoSans[YTLC,opsz,wdth,wght].ttf",
+          "axes": {
+            "wght": 200.0,
+            "wdth": 100.0,
+            "opsz": 12.0,
+            "YTLC": 500.0
+          },
+          "slope": 0.0,
+          "xh": 484.0,
+          "cap": 705.0
+        },
+        {
+          "family": "Manrope",
+          "file": "Manrope[wght].ttf",
+          "axes": {
+            "wght": 200.0
+          },
+          "slope": 0.0,
+          "xh": 540.0,
+          "cap": 720.0
+        },
+        {
+          "family": "Rubik",
+          "file": "Rubik[wght].ttf",
+          "axes": {
+            "wght": 300.0
+          },
+          "slope": 0.0,
+          "xh": 520.0,
+          "cap": 700.0
+        },
+        {
+          "family": "Outfit",
+          "file": "Outfit[wght].ttf",
+          "axes": {
+            "wght": 100.0
+          },
+          "slope": 0.0,
+          "xh": 460.0,
+          "cap": 676.0
+        },
+        {
+          "family": "Plus Jakarta Sans",
+          "file": "PlusJakartaSans[wght].ttf",
+          "axes": {
+            "wght": 200.0
+          },
+          "slope": 0.0,
+          "xh": 526.0,
+          "cap": 745.0
+        }
+      ],
+      "meanSlope": 0.0,
+      "influence": {
+        "Roboto": 0.0625,
+        "Open Sans": 0.0625,
+        "Google Sans": 0.0625,
+        "Inter": 0.0625,
+        "Montserrat": 0.0625,
+        "Poppins": 0.0625,
+        "Lato": 0.0625,
+        "Arimo": 0.0625,
+        "Noto Sans": 0.0625,
+        "DM Sans": 0.0625,
+        "Raleway": 0.0625,
+        "Nunito Sans": 0.0625,
+        "Manrope": 0.0625,
+        "Rubik": 0.0625,
+        "Outfit": 0.0625,
+        "Plus Jakarta Sans": 0.0625
+      }
+    },
+    {
+      "xh": 518.8883903620113,
+      "cap": 708.583251953125,
+      "italic": 0,
+      "weight": 200,
+      "members": [
+        {
+          "family": "Roboto",
+          "file": "Roboto[wdth,wght].ttf",
+          "axes": {
+            "wght": 200.0,
+            "wdth": 100.0
+          },
+          "slope": 0.0,
+          "xh": 528.3203125,
+          "cap": 710.9375
+        },
+        {
+          "family": "Open Sans",
+          "file": "OpenSans[wdth,wght].ttf",
+          "axes": {
+            "wght": 300.0,
+            "wdth": 100.0
+          },
+          "slope": 0.0,
+          "xh": 530.76171875,
+          "cap": 713.8671875
+        },
+        {
+          "family": "Google Sans",
+          "file": "GoogleSans[GRAD,opsz,wght].ttf",
+          "axes": {
+            "opsz": 17.0,
+            "wght": 400.0,
+            "GRAD": 0.0
+          },
+          "slope": 0.0,
+          "xh": 526.0,
+          "cap": 716.0
+        },
+        {
+          "family": "Inter",
+          "file": "Inter[opsz,wght].ttf",
+          "axes": {
+            "opsz": 14.0,
+            "wght": 200.0
+          },
+          "slope": 0.0,
+          "xh": 545.8984375,
+          "cap": 727.5390625
+        },
+        {
+          "family": "Montserrat",
+          "file": "Montserrat[wght].ttf",
+          "axes": {
+            "wght": 200.0
+          },
+          "slope": 0.0,
+          "xh": 519.1668063704946,
+          "cap": 700.0
+        },
+        {
+          "family": "Poppins",
+          "file": "Poppins-ExtraLight.ttf",
+          "axes": {},
+          "slope": 0.0,
+          "xh": 543.0,
+          "cap": 702.0
+        },
+        {
+          "family": "Lato",
+          "file": "Lato-ExtraLight.ttf",
+          "axes": {},
+          "slope": 0.0,
+          "xh": 493.0,
+          "cap": 703.0
+        },
+        {
+          "family": "Arimo",
+          "file": "Arimo[wght].ttf",
+          "axes": {
+            "wght": 400.0
+          },
+          "slope": 0.0,
+          "xh": 528.3203125,
+          "cap": 687.98828125
+        },
+        {
+          "family": "Noto Sans",
+          "file": "NotoSans[wdth,wght].ttf",
+          "axes": {
+            "wght": 200.0,
+            "wdth": 100.0
+          },
+          "slope": 0.0,
+          "xh": 529.6251449408031,
+          "cap": 714.0
+        },
+        {
+          "family": "DM Sans",
+          "file": "DMSans[opsz,wght].ttf",
+          "axes": {
+            "opsz": 14.0,
+            "wght": 200.0
+          },
+          "slope": 0.0,
+          "xh": 503.5035699901139,
+          "cap": 700.0
+        },
+        {
+          "family": "Raleway",
+          "file": "Raleway[wght].ttf",
+          "axes": {
+            "wght": 200.0
+          },
+          "slope": 0.0,
+          "xh": 519.617943240769,
+          "cap": 710.0
+        },
+        {
+          "family": "Nunito Sans",
+          "file": "NunitoSans[YTLC,opsz,wdth,wght].ttf",
+          "axes": {
+            "wght": 200.0,
+            "wdth": 100.0,
+            "opsz": 12.0,
+            "YTLC": 500.0
+          },
+          "slope": 0.0,
+          "xh": 484.0,
+          "cap": 705.0
+        },
+        {
+          "family": "Manrope",
+          "file": "Manrope[wght].ttf",
+          "axes": {
+            "wght": 200.0
+          },
+          "slope": 0.0,
+          "xh": 540.0,
+          "cap": 720.0
+        },
+        {
+          "family": "Rubik",
+          "file": "Rubik[wght].ttf",
+          "axes": {
+            "wght": 300.0
+          },
+          "slope": 0.0,
+          "xh": 520.0,
+          "cap": 700.0
+        },
+        {
+          "family": "Outfit",
+          "file": "Outfit[wght].ttf",
+          "axes": {
+            "wght": 200.0
+          },
+          "slope": 0.0,
+          "xh": 465.0,
+          "cap": 682.0
+        },
+        {
+          "family": "Plus Jakarta Sans",
+          "file": "PlusJakartaSans[wght].ttf",
+          "axes": {
+            "wght": 200.0
+          },
+          "slope": 0.0,
+          "xh": 526.0,
+          "cap": 745.0
+        }
+      ],
+      "meanSlope": 0.0,
+      "influence": {
+        "Roboto": 0.0625,
+        "Open Sans": 0.0625,
+        "Google Sans": 0.0625,
+        "Inter": 0.0625,
+        "Montserrat": 0.0625,
+        "Poppins": 0.0625,
+        "Lato": 0.0625,
+        "Arimo": 0.0625,
+        "Noto Sans": 0.0625,
+        "DM Sans": 0.0625,
+        "Raleway": 0.0625,
+        "Nunito Sans": 0.0625,
+        "Manrope": 0.0625,
+        "Rubik": 0.0625,
+        "Outfit": 0.0625,
+        "Plus Jakarta Sans": 0.0625
+      }
+    },
+    {
+      "xh": 520.4232742013403,
+      "cap": 709.052001953125,
+      "italic": 0,
+      "weight": 300,
+      "members": [
+        {
+          "family": "Roboto",
+          "file": "Roboto[wdth,wght].ttf",
+          "axes": {
+            "wght": 300.0,
+            "wdth": 100.0
+          },
+          "slope": 0.0,
+          "xh": 528.3203125,
+          "cap": 710.9375
+        },
+        {
+          "family": "Open Sans",
+          "file": "OpenSans[wdth,wght].ttf",
+          "axes": {
+            "wght": 300.0,
+            "wdth": 100.0
+          },
+          "slope": 0.0,
+          "xh": 530.76171875,
+          "cap": 713.8671875
+        },
+        {
+          "family": "Google Sans",
+          "file": "GoogleSans[GRAD,opsz,wght].ttf",
+          "axes": {
+            "opsz": 17.0,
+            "wght": 400.0,
+            "GRAD": 0.0
+          },
+          "slope": 0.0,
+          "xh": 526.0,
+          "cap": 716.0
+        },
+        {
+          "family": "Inter",
+          "file": "Inter[opsz,wght].ttf",
+          "axes": {
+            "opsz": 14.0,
+            "wght": 300.0
+          },
+          "slope": 0.0,
+          "xh": 545.8984375,
+          "cap": 727.5390625
+        },
+        {
+          "family": "Montserrat",
+          "file": "Montserrat[wght].ttf",
+          "axes": {
+            "wght": 300.0
+          },
+          "slope": 0.0,
+          "xh": 522.0,
+          "cap": 700.0
+        },
+        {
+          "family": "Poppins",
+          "file": "Poppins-Light.ttf",
+          "axes": {},
+          "slope": 0.0,
+          "xh": 546.0,
+          "cap": 699.0
+        },
+        {
+          "family": "Lato",
+          "file": "Lato-Light.ttf",
+          "axes": {},
+          "slope": 0.0,
+          "xh": 497.5,
+          "cap": 707.5
+        },
+        {
+          "family": "Arimo",
+          "file": "Arimo[wght].ttf",
+          "axes": {
+            "wght": 400.0
+          },
+          "slope": 0.0,
+          "xh": 528.3203125,
+          "cap": 687.98828125
+        },
+        {
+          "family": "Noto Sans",
+          "file": "NotoSans[wdth,wght].ttf",
+          "axes": {
+            "wght": 300.0,
+            "wdth": 100.0
+          },
+          "slope": 0.0,
+          "xh": 531.9998550591969,
+          "cap": 714.0
+        },
+        {
+          "family": "DM Sans",
+          "file": "DMSans[opsz,wght].ttf",
+          "axes": {
+            "opsz": 14.0,
+            "wght": 300.0
+          },
+          "slope": 0.0,
+          "xh": 503.5035699901139,
+          "cap": 700.0
+        },
+        {
+          "family": "Raleway",
+          "file": "Raleway[wght].ttf",
+          "axes": {
+            "wght": 300.0
+          },
+          "slope": 0.0,
+          "xh": 520.3237717424473,
+          "cap": 710.0
+        },
+        {
+          "family": "Nunito Sans",
+          "file": "NunitoSans[YTLC,opsz,wdth,wght].ttf",
+          "axes": {
+            "wght": 300.0,
+            "wdth": 100.0,
+            "opsz": 12.0,
+            "YTLC": 500.0
+          },
+          "slope": 0.0,
+          "xh": 485.1444091796875,
+          "cap": 705.0
+        },
+        {
+          "family": "Manrope",
+          "file": "Manrope[wght].ttf",
+          "axes": {
+            "wght": 300.0
+          },
+          "slope": 0.0,
+          "xh": 540.0,
+          "cap": 720.0
+        },
+        {
+          "family": "Rubik",
+          "file": "Rubik[wght].ttf",
+          "axes": {
+            "wght": 300.0
+          },
+          "slope": 0.0,
+          "xh": 520.0,
+          "cap": 700.0
+        },
+        {
+          "family": "Outfit",
+          "file": "Outfit[wght].ttf",
+          "axes": {
+            "wght": 300.0
+          },
+          "slope": 0.0,
+          "xh": 470.0,
+          "cap": 688.0
+        },
+        {
+          "family": "Plus Jakarta Sans",
+          "file": "PlusJakartaSans[wght].ttf",
+          "axes": {
+            "wght": 300.0
+          },
+          "slope": 0.0,
+          "xh": 531.0,
+          "cap": 745.0
+        }
+      ],
+      "meanSlope": 0.0,
+      "influence": {
+        "Roboto": 0.0625,
+        "Open Sans": 0.0625,
+        "Google Sans": 0.0625,
+        "Inter": 0.0625,
+        "Montserrat": 0.0625,
+        "Poppins": 0.0625,
+        "Lato": 0.0625,
+        "Arimo": 0.0625,
+        "Noto Sans": 0.0625,
+        "DM Sans": 0.0625,
+        "Raleway": 0.0625,
+        "Nunito Sans": 0.0625,
+        "Manrope": 0.0625,
+        "Rubik": 0.0625,
+        "Outfit": 0.0625,
+        "Plus Jakarta Sans": 0.0625
+      }
+    },
+    {
+      "xh": 524.0596452804599,
+      "cap": 710.208251953125,
+      "italic": 0,
+      "weight": 500,
+      "members": [
+        {
+          "family": "Roboto",
+          "file": "Roboto[wdth,wght].ttf",
+          "axes": {
+            "wght": 500.0,
+            "wdth": 100.0
+          },
+          "slope": 0.0,
+          "xh": 528.3203125,
+          "cap": 710.9375
+        },
+        {
+          "family": "Open Sans",
+          "file": "OpenSans[wdth,wght].ttf",
+          "axes": {
+            "wght": 500.0,
+            "wdth": 100.0
+          },
+          "slope": 0.0,
+          "xh": 537.841796875,
+          "cap": 713.8671875
+        },
+        {
+          "family": "Google Sans",
+          "file": "GoogleSans[GRAD,opsz,wght].ttf",
+          "axes": {
+            "opsz": 17.0,
+            "wght": 500.0,
+            "GRAD": 0.0
+          },
+          "slope": 0.0,
+          "xh": 526.0,
+          "cap": 716.0
+        },
+        {
+          "family": "Inter",
+          "file": "Inter[opsz,wght].ttf",
+          "axes": {
+            "opsz": 14.0,
+            "wght": 500.0
+          },
+          "slope": 0.0,
+          "xh": 545.8984375,
+          "cap": 727.5390625
+        },
+        {
+          "family": "Montserrat",
+          "file": "Montserrat[wght].ttf",
+          "axes": {
+            "wght": 500.0
+          },
+          "slope": 0.0,
+          "xh": 529.6676445934619,
+          "cap": 700.0
+        },
+        {
+          "family": "Poppins",
+          "file": "Poppins-Medium.ttf",
+          "axes": {},
+          "slope": 0.0,
+          "xh": 551.0,
+          "cap": 695.0
+        },
+        {
+          "family": "Lato",
+          "file": "Lato-Medium.ttf",
+          "axes": {},
+          "slope": 0.0,
+          "xh": 508.0,
+          "cap": 718.0
+        },
+        {
+          "family": "Arimo",
+          "file": "Arimo[wght].ttf",
+          "axes": {
+            "wght": 500.0
+          },
+          "slope": 0.0,
+          "xh": 528.3203125,
+          "cap": 687.98828125
+        },
+        {
+          "family": "Noto Sans",
+          "file": "NotoSans[wdth,wght].ttf",
+          "axes": {
+            "wght": 500.0,
+            "wdth": 100.0
+          },
+          "slope": 0.0,
+          "xh": 538.9505903725329,
+          "cap": 714.0
+        },
+        {
+          "family": "DM Sans",
+          "file": "DMSans[opsz,wght].ttf",
+          "axes": {
+            "opsz": 14.0,
+            "wght": 500.0
+          },
+          "slope": 0.0,
+          "xh": 503.5035699901139,
+          "cap": 700.0
+        },
+        {
+          "family": "Raleway",
+          "file": "Raleway[wght].ttf",
+          "axes": {
+            "wght": 500.0
+          },
+          "slope": 0.0,
+          "xh": 522.0,
+          "cap": 710.0
+        },
+        {
+          "family": "Nunito Sans",
+          "file": "NunitoSans[YTLC,opsz,wdth,wght].ttf",
+          "axes": {
+            "wght": 500.0,
+            "wdth": 100.0,
+            "opsz": 12.0,
+            "YTLC": 500.0
+          },
+          "slope": 0.0,
+          "xh": 486.95166015625,
+          "cap": 705.0
+        },
+        {
+          "family": "Manrope",
+          "file": "Manrope[wght].ttf",
+          "axes": {
+            "wght": 500.0
+          },
+          "slope": 0.0,
+          "xh": 540.0,
+          "cap": 720.0
+        },
+        {
+          "family": "Rubik",
+          "file": "Rubik[wght].ttf",
+          "axes": {
+            "wght": 500.0
+          },
+          "slope": 0.0,
+          "xh": 520.0,
+          "cap": 700.0
+        },
+        {
+          "family": "Outfit",
+          "file": "Outfit[wght].ttf",
+          "axes": {
+            "wght": 500.0
+          },
+          "slope": 0.0,
+          "xh": 480.0,
+          "cap": 700.0
+        },
+        {
+          "family": "Plus Jakarta Sans",
+          "file": "PlusJakartaSans[wght].ttf",
+          "axes": {
+            "wght": 500.0
+          },
+          "slope": 0.0,
+          "xh": 538.5,
+          "cap": 745.0
+        }
+      ],
+      "meanSlope": 0.0,
+      "influence": {
+        "Roboto": 0.0625,
+        "Open Sans": 0.0625,
+        "Google Sans": 0.0625,
+        "Inter": 0.0625,
+        "Montserrat": 0.0625,
+        "Poppins": 0.0625,
+        "Lato": 0.0625,
+        "Arimo": 0.0625,
+        "Noto Sans": 0.0625,
+        "DM Sans": 0.0625,
+        "Raleway": 0.0625,
+        "Nunito Sans": 0.0625,
+        "Manrope": 0.0625,
+        "Rubik": 0.0625,
+        "Outfit": 0.0625,
+        "Plus Jakarta Sans": 0.0625
+      }
+    },
+    {
+      "xh": 525.4472302151298,
+      "cap": 710.708251953125,
+      "italic": 0,
+      "weight": 600,
+      "members": [
+        {
+          "family": "Roboto",
+          "file": "Roboto[wdth,wght].ttf",
+          "axes": {
+            "wght": 600.0,
+            "wdth": 100.0
+          },
+          "slope": 0.0,
+          "xh": 528.3203125,
+          "cap": 710.9375
+        },
+        {
+          "family": "Open Sans",
+          "file": "OpenSans[wdth,wght].ttf",
+          "axes": {
+            "wght": 600.0,
+            "wdth": 100.0
+          },
+          "slope": 0.0,
+          "xh": 540.52734375,
+          "cap": 713.8671875
+        },
+        {
+          "family": "Google Sans",
+          "file": "GoogleSans[GRAD,opsz,wght].ttf",
+          "axes": {
+            "opsz": 17.0,
+            "wght": 600.0,
+            "GRAD": 0.0
+          },
+          "slope": 0.0,
+          "xh": 526.0,
+          "cap": 716.0
+        },
+        {
+          "family": "Inter",
+          "file": "Inter[opsz,wght].ttf",
+          "axes": {
+            "opsz": 14.0,
+            "wght": 600.0
+          },
+          "slope": 0.0,
+          "xh": 545.8984375,
+          "cap": 727.5390625
+        },
+        {
+          "family": "Montserrat",
+          "file": "Montserrat[wght].ttf",
+          "axes": {
+            "wght": 600.0
+          },
+          "slope": 0.0,
+          "xh": 533.9396271406894,
+          "cap": 700.0
+        },
+        {
+          "family": "Poppins",
+          "file": "Poppins-SemiBold.ttf",
+          "axes": {},
+          "slope": 0.0,
+          "xh": 554.0,
+          "cap": 698.0
+        },
+        {
+          "family": "Lato",
+          "file": "Lato-SemiBold.ttf",
+          "axes": {},
+          "slope": 0.0,
+          "xh": 510.0,
+          "cap": 720.0
+        },
+        {
+          "family": "Arimo",
+          "file": "Arimo[wght].ttf",
+          "axes": {
+            "wght": 600.0
+          },
+          "slope": 0.0,
+          "xh": 528.3203125,
+          "cap": 687.98828125
+        },
+        {
+          "family": "Noto Sans",
+          "file": "NotoSans[wdth,wght].ttf",
+          "axes": {
+            "wght": 600.0,
+            "wdth": 100.0
+          },
+          "slope": 0.0,
+          "xh": 542.2293376025615,
+          "cap": 714.0
+        },
+        {
+          "family": "DM Sans",
+          "file": "DMSans[opsz,wght].ttf",
+          "axes": {
+            "opsz": 14.0,
+            "wght": 600.0
+          },
+          "slope": 0.0,
+          "xh": 503.5035699901139,
+          "cap": 700.0
+        },
+        {
+          "family": "Raleway",
+          "file": "Raleway[wght].ttf",
+          "axes": {
+            "wght": 600.0
+          },
+          "slope": 0.0,
+          "xh": 522.8626653102747,
+          "cap": 710.0
+        },
+        {
+          "family": "Nunito Sans",
+          "file": "NunitoSans[YTLC,opsz,wdth,wght].ttf",
+          "axes": {
+            "wght": 600.0,
+            "wdth": 100.0,
+            "opsz": 12.0,
+            "YTLC": 500.0
+          },
+          "slope": 0.0,
+          "xh": 487.5540771484375,
+          "cap": 705.0
+        },
+        {
+          "family": "Manrope",
+          "file": "Manrope[wght].ttf",
+          "axes": {
+            "wght": 600.0
+          },
+          "slope": 0.0,
+          "xh": 540.0,
+          "cap": 720.0
+        },
+        {
+          "family": "Rubik",
+          "file": "Rubik[wght].ttf",
+          "axes": {
+            "wght": 600.0
+          },
+          "slope": 0.0,
+          "xh": 520.0,
+          "cap": 700.0
+        },
+        {
+          "family": "Outfit",
+          "file": "Outfit[wght].ttf",
+          "axes": {
+            "wght": 600.0
+          },
+          "slope": 0.0,
+          "xh": 483.0,
+          "cap": 703.0
+        },
+        {
+          "family": "Plus Jakarta Sans",
+          "file": "PlusJakartaSans[wght].ttf",
+          "axes": {
+            "wght": 600.0
+          },
+          "slope": 0.0,
+          "xh": 541.0,
+          "cap": 745.0
+        }
+      ],
+      "meanSlope": 0.0,
+      "influence": {
+        "Roboto": 0.0625,
+        "Open Sans": 0.0625,
+        "Google Sans": 0.0625,
+        "Inter": 0.0625,
+        "Montserrat": 0.0625,
+        "Poppins": 0.0625,
+        "Lato": 0.0625,
+        "Arimo": 0.0625,
+        "Noto Sans": 0.0625,
+        "DM Sans": 0.0625,
+        "Raleway": 0.0625,
+        "Nunito Sans": 0.0625,
+        "Manrope": 0.0625,
+        "Rubik": 0.0625,
+        "Outfit": 0.0625,
+        "Plus Jakarta Sans": 0.0625
+      }
+    },
+    {
+      "xh": 527.1996424160528,
+      "cap": 711.333251953125,
+      "italic": 0,
+      "weight": 700,
+      "members": [
+        {
+          "family": "Roboto",
+          "file": "Roboto[wdth,wght].ttf",
+          "axes": {
+            "wght": 700.0,
+            "wdth": 100.0
+          },
+          "slope": 0.0,
+          "xh": 528.3203125,
+          "cap": 710.9375
+        },
+        {
+          "family": "Open Sans",
+          "file": "OpenSans[wdth,wght].ttf",
+          "axes": {
+            "wght": 700.0,
+            "wdth": 100.0
+          },
+          "slope": 0.0,
+          "xh": 545.8984375,
+          "cap": 713.8671875
+        },
+        {
+          "family": "Google Sans",
+          "file": "GoogleSans[GRAD,opsz,wght].ttf",
+          "axes": {
+            "opsz": 17.0,
+            "wght": 700.0,
+            "GRAD": 0.0
+          },
+          "slope": 0.0,
+          "xh": 526.0,
+          "cap": 716.0
+        },
+        {
+          "family": "Inter",
+          "file": "Inter[opsz,wght].ttf",
+          "axes": {
+            "opsz": 14.0,
+            "wght": 700.0
+          },
+          "slope": 0.0,
+          "xh": 545.8984375,
+          "cap": 727.5390625
+        },
+        {
+          "family": "Montserrat",
+          "file": "Montserrat[wght].ttf",
+          "axes": {
+            "wght": 700.0
+          },
+          "slope": 0.0,
+          "xh": 537.9489486234555,
+          "cap": 700.0
+        },
+        {
+          "family": "Poppins",
+          "file": "Poppins-Bold.ttf",
+          "axes": {},
+          "slope": 0.0,
+          "xh": 558.0,
+          "cap": 702.0
+        },
+        {
+          "family": "Lato",
+          "file": "Lato-Bold.ttf",
+          "axes": {},
+          "slope": 0.0,
+          "xh": 513.0,
+          "cap": 723.0
+        },
+        {
+          "family": "Arimo",
+          "file": "Arimo[wght].ttf",
+          "axes": {
+            "wght": 700.0
+          },
+          "slope": 0.0,
+          "xh": 528.3203125,
+          "cap": 687.98828125
+        },
+        {
+          "family": "Noto Sans",
+          "file": "NotoSans[wdth,wght].ttf",
+          "axes": {
+            "wght": 700.0,
+            "wdth": 100.0
+          },
+          "slope": 0.0,
+          "xh": 546.0003943260826,
+          "cap": 714.0
+        },
+        {
+          "family": "DM Sans",
+          "file": "DMSans[opsz,wght].ttf",
+          "axes": {
+            "opsz": 14.0,
+            "wght": 700.0
+          },
+          "slope": 0.0,
+          "xh": 503.5035699901139,
+          "cap": 700.0
+        },
+        {
+          "family": "Raleway",
+          "file": "Raleway[wght].ttf",
+          "axes": {
+            "wght": 700.0
+          },
+          "slope": 0.0,
+          "xh": 523.8038657171924,
+          "cap": 710.0
+        },
+        {
+          "family": "Nunito Sans",
+          "file": "NunitoSans[YTLC,opsz,wdth,wght].ttf",
+          "axes": {
+            "wght": 700.0,
+            "wdth": 100.0,
+            "opsz": 12.0,
+            "YTLC": 500.0
+          },
+          "slope": 0.0,
+          "xh": 489.0,
+          "cap": 705.0
+        },
+        {
+          "family": "Manrope",
+          "file": "Manrope[wght].ttf",
+          "axes": {
+            "wght": 700.0
+          },
+          "slope": 0.0,
+          "xh": 540.0,
+          "cap": 720.0
+        },
+        {
+          "family": "Rubik",
+          "file": "Rubik[wght].ttf",
+          "axes": {
+            "wght": 700.0
+          },
+          "slope": 0.0,
+          "xh": 520.0,
+          "cap": 700.0
+        },
+        {
+          "family": "Outfit",
+          "file": "Outfit[wght].ttf",
+          "axes": {
+            "wght": 700.0
+          },
+          "slope": 0.0,
+          "xh": 486.0,
+          "cap": 706.0
+        },
+        {
+          "family": "Plus Jakarta Sans",
+          "file": "PlusJakartaSans[wght].ttf",
+          "axes": {
+            "wght": 700.0
+          },
+          "slope": 0.0,
+          "xh": 543.5,
+          "cap": 745.0
+        }
+      ],
+      "meanSlope": 0.0,
+      "influence": {
+        "Roboto": 0.0625,
+        "Open Sans": 0.0625,
+        "Google Sans": 0.0625,
+        "Inter": 0.0625,
+        "Montserrat": 0.0625,
+        "Poppins": 0.0625,
+        "Lato": 0.0625,
+        "Arimo": 0.0625,
+        "Noto Sans": 0.0625,
+        "DM Sans": 0.0625,
+        "Raleway": 0.0625,
+        "Nunito Sans": 0.0625,
+        "Manrope": 0.0625,
+        "Rubik": 0.0625,
+        "Outfit": 0.0625,
+        "Plus Jakarta Sans": 0.0625
+      }
+    },
+    {
+      "xh": 529.1706632294934,
+      "cap": 712.052001953125,
+      "italic": 0,
+      "weight": 800,
+      "members": [
+        {
+          "family": "Roboto",
+          "file": "Roboto[wdth,wght].ttf",
+          "axes": {
+            "wght": 800.0,
+            "wdth": 100.0
+          },
+          "slope": 0.0,
+          "xh": 528.3203125,
+          "cap": 710.9375
+        },
+        {
+          "family": "Open Sans",
+          "file": "OpenSans[wdth,wght].ttf",
+          "axes": {
+            "wght": 800.0,
+            "wdth": 100.0
+          },
+          "slope": 0.0,
+          "xh": 553.22265625,
+          "cap": 713.8671875
+        },
+        {
+          "family": "Google Sans",
+          "file": "GoogleSans[GRAD,opsz,wght].ttf",
+          "axes": {
+            "opsz": 17.0,
+            "wght": 700.0,
+            "GRAD": 0.0
+          },
+          "slope": 0.0,
+          "xh": 526.0,
+          "cap": 716.0
+        },
+        {
+          "family": "Inter",
+          "file": "Inter[opsz,wght].ttf",
+          "axes": {
+            "opsz": 14.0,
+            "wght": 800.0
+          },
+          "slope": 0.0,
+          "xh": 545.8984375,
+          "cap": 727.5390625
+        },
+        {
+          "family": "Montserrat",
+          "file": "Montserrat[wght].ttf",
+          "axes": {
+            "wght": 800.0
+          },
+          "slope": 0.0,
+          "xh": 542.3452200303491,
+          "cap": 700.0
+        },
+        {
+          "family": "Poppins",
+          "file": "Poppins-ExtraBold.ttf",
+          "axes": {},
+          "slope": 0.0,
+          "xh": 561.0,
+          "cap": 705.0
+        },
+        {
+          "family": "Lato",
+          "file": "Lato-ExtraBold.ttf",
+          "axes": {},
+          "slope": 0.0,
+          "xh": 518.5,
+          "cap": 728.5
+        },
+        {
+          "family": "Arimo",
+          "file": "Arimo[wght].ttf",
+          "axes": {
+            "wght": 700.0
+          },
+          "slope": 0.0,
+          "xh": 528.3203125,
+          "cap": 687.98828125
+        },
+        {
+          "family": "Noto Sans",
+          "file": "NotoSans[wdth,wght].ttf",
+          "axes": {
+            "wght": 800.0,
+            "wdth": 100.0
+          },
+          "slope": 0.0,
+          "xh": 549.2307464889019,
+          "cap": 714.0
+        },
+        {
+          "family": "DM Sans",
+          "file": "DMSans[opsz,wght].ttf",
+          "axes": {
+            "opsz": 14.0,
+            "wght": 800.0
+          },
+          "slope": 0.0,
+          "xh": 503.5035699901139,
+          "cap": 700.0
+        },
+        {
+          "family": "Raleway",
+          "file": "Raleway[wght].ttf",
+          "axes": {
+            "wght": 800.0
+          },
+          "slope": 0.0,
+          "xh": 524.8231943031536,
+          "cap": 710.0
+        },
+        {
+          "family": "Nunito Sans",
+          "file": "NunitoSans[YTLC,opsz,wdth,wght].ttf",
+          "axes": {
+            "wght": 800.0,
+            "wdth": 100.0,
+            "opsz": 12.0,
+            "YTLC": 500.0
+          },
+          "slope": 0.0,
+          "xh": 490.566162109375,
+          "cap": 705.0
+        },
+        {
+          "family": "Manrope",
+          "file": "Manrope[wght].ttf",
+          "axes": {
+            "wght": 800.0
+          },
+          "slope": 0.0,
+          "xh": 540.0,
+          "cap": 720.0
+        },
+        {
+          "family": "Rubik",
+          "file": "Rubik[wght].ttf",
+          "axes": {
+            "wght": 800.0
+          },
+          "slope": 0.0,
+          "xh": 520.0,
+          "cap": 700.0
+        },
+        {
+          "family": "Outfit",
+          "file": "Outfit[wght].ttf",
+          "axes": {
+            "wght": 800.0
+          },
+          "slope": 0.0,
+          "xh": 489.0,
+          "cap": 709.0
+        },
+        {
+          "family": "Plus Jakarta Sans",
+          "file": "PlusJakartaSans[wght].ttf",
+          "axes": {
+            "wght": 800.0
+          },
+          "slope": 0.0,
+          "xh": 546.0,
+          "cap": 745.0
+        }
+      ],
+      "meanSlope": 0.0,
+      "influence": {
+        "Roboto": 0.0625,
+        "Open Sans": 0.0625,
+        "Google Sans": 0.0625,
+        "Inter": 0.0625,
+        "Montserrat": 0.0625,
+        "Poppins": 0.0625,
+        "Lato": 0.0625,
+        "Arimo": 0.0625,
+        "Noto Sans": 0.0625,
+        "DM Sans": 0.0625,
+        "Raleway": 0.0625,
+        "Nunito Sans": 0.0625,
+        "Manrope": 0.0625,
+        "Rubik": 0.0625,
+        "Outfit": 0.0625,
+        "Plus Jakarta Sans": 0.0625
+      }
+    },
+    {
+      "xh": 530.0598773602219,
+      "cap": 712.239501953125,
+      "italic": 0,
+      "weight": 900,
+      "members": [
+        {
+          "family": "Roboto",
+          "file": "Roboto[wdth,wght].ttf",
+          "axes": {
+            "wght": 900.0,
+            "wdth": 100.0
+          },
+          "slope": 0.0,
+          "xh": 528.3203125,
+          "cap": 710.9375
+        },
+        {
+          "family": "Open Sans",
+          "file": "OpenSans[wdth,wght].ttf",
+          "axes": {
+            "wght": 800.0,
+            "wdth": 100.0
+          },
+          "slope": 0.0,
+          "xh": 553.22265625,
+          "cap": 713.8671875
+        },
+        {
+          "family": "Google Sans",
+          "file": "GoogleSans[GRAD,opsz,wght].ttf",
+          "axes": {
+            "opsz": 17.0,
+            "wght": 700.0,
+            "GRAD": 0.0
+          },
+          "slope": 0.0,
+          "xh": 526.0,
+          "cap": 716.0
+        },
+        {
+          "family": "Inter",
+          "file": "Inter[opsz,wght].ttf",
+          "axes": {
+            "opsz": 14.0,
+            "wght": 900.0
+          },
+          "slope": 0.0,
+          "xh": 545.8984375,
+          "cap": 727.5390625
+        },
+        {
+          "family": "Montserrat",
+          "file": "Montserrat[wght].ttf",
+          "axes": {
+            "wght": 900.0
+          },
+          "slope": 0.0,
+          "xh": 547.0,
+          "cap": 700.0
+        },
+        {
+          "family": "Poppins",
+          "file": "Poppins-Black.ttf",
+          "axes": {},
+          "slope": 0.0,
+          "xh": 564.0,
+          "cap": 708.0
+        },
+        {
+          "family": "Lato",
+          "file": "Lato-Black.ttf",
+          "axes": {},
+          "slope": 0.0,
+          "xh": 515.5,
+          "cap": 725.5
+        },
+        {
+          "family": "Arimo",
+          "file": "Arimo[wght].ttf",
+          "axes": {
+            "wght": 700.0
+          },
+          "slope": 0.0,
+          "xh": 528.3203125,
+          "cap": 687.98828125
+        },
+        {
+          "family": "Noto Sans",
+          "file": "NotoSans[wdth,wght].ttf",
+          "axes": {
+            "wght": 900.0,
+            "wdth": 100.0
+          },
+          "slope": 0.0,
+          "xh": 553.0,
+          "cap": 714.0
+        },
+        {
+          "family": "DM Sans",
+          "file": "DMSans[opsz,wght].ttf",
+          "axes": {
+            "opsz": 14.0,
+            "wght": 900.0
+          },
+          "slope": 0.0,
+          "xh": 503.5035699901139,
+          "cap": 700.0
+        },
+        {
+          "family": "Raleway",
+          "file": "Raleway[wght].ttf",
+          "axes": {
+            "wght": 900.0
+          },
+          "slope": 0.0,
+          "xh": 526.0,
+          "cap": 710.0
+        },
+        {
+          "family": "Nunito Sans",
+          "file": "NunitoSans[YTLC,opsz,wdth,wght].ttf",
+          "axes": {
+            "wght": 900.0,
+            "wdth": 100.0,
+            "opsz": 12.0,
+            "YTLC": 500.0
+          },
+          "slope": 0.0,
+          "xh": 492.1927490234375,
+          "cap": 705.0
+        },
+        {
+          "family": "Manrope",
+          "file": "Manrope[wght].ttf",
+          "axes": {
+            "wght": 800.0
+          },
+          "slope": 0.0,
+          "xh": 540.0,
+          "cap": 720.0
+        },
+        {
+          "family": "Rubik",
+          "file": "Rubik[wght].ttf",
+          "axes": {
+            "wght": 900.0
+          },
+          "slope": 0.0,
+          "xh": 520.0,
+          "cap": 700.0
+        },
+        {
+          "family": "Outfit",
+          "file": "Outfit[wght].ttf",
+          "axes": {
+            "wght": 900.0
+          },
+          "slope": 0.0,
+          "xh": 492.0,
+          "cap": 712.0
+        },
+        {
+          "family": "Plus Jakarta Sans",
+          "file": "PlusJakartaSans[wght].ttf",
+          "axes": {
+            "wght": 800.0
+          },
+          "slope": 0.0,
+          "xh": 546.0,
+          "cap": 745.0
+        }
+      ],
+      "meanSlope": 0.0,
+      "influence": {
+        "Roboto": 0.0625,
+        "Open Sans": 0.0625,
+        "Google Sans": 0.0625,
+        "Inter": 0.0625,
+        "Montserrat": 0.0625,
+        "Poppins": 0.0625,
+        "Lato": 0.0625,
+        "Arimo": 0.0625,
+        "Noto Sans": 0.0625,
+        "DM Sans": 0.0625,
+        "Raleway": 0.0625,
+        "Nunito Sans": 0.0625,
+        "Manrope": 0.0625,
+        "Rubik": 0.0625,
+        "Outfit": 0.0625,
+        "Plus Jakarta Sans": 0.0625
+      }
+    },
+    {
+      "xh": 520.5209023207224,
+      "cap": 709.5951450892857,
+      "italic": 1,
+      "weight": 100,
+      "members": [
+        {
+          "family": "Roboto",
+          "file": "Roboto-Italic[wdth,wght].ttf",
+          "axes": {
+            "wght": 100.0,
+            "wdth": 100.0
+          },
+          "slope": 0.1720467032967033,
+          "xh": 528.80859375,
+          "cap": 710.9375
+        },
+        {
+          "family": "Open Sans",
+          "file": "OpenSans-Italic[wdth,wght].ttf",
+          "axes": {
+            "wght": 300.0,
+            "wdth": 100.0
+          },
+          "slope": 0.21169630642954856,
+          "xh": 530.76171875,
+          "cap": 713.8671875
+        },
+        {
+          "family": "Google Sans",
+          "file": "GoogleSans-Italic[GRAD,opsz,wght].ttf",
+          "axes": {
+            "opsz": 17.0,
+            "wght": 400.0,
+            "GRAD": 0.0
+          },
+          "slope": 0.17597765363128492,
+          "xh": 526.0,
+          "cap": 716.0
+        },
+        {
+          "family": "Inter",
+          "file": "Inter-Italic[opsz,wght].ttf",
+          "axes": {
+            "opsz": 14.0,
+            "wght": 100.0
+          },
+          "slope": 0.1657718120805369,
+          "xh": 545.8984375,
+          "cap": 727.5390625
+        },
+        {
+          "family": "Montserrat",
+          "file": "Montserrat-Italic[wght].ttf",
+          "axes": {
+            "wght": 100.0
+          },
+          "slope": 0.2,
+          "xh": 517.0,
+          "cap": 700.0
+        },
+        {
+          "family": "Poppins",
+          "file": "Poppins-ThinItalic.ttf",
+          "axes": {},
+          "slope": 0.17755681818181818,
+          "xh": 540.0,
+          "cap": 704.0
+        },
+        {
+          "family": "Lato",
+          "file": "Lato-ThinItalic.ttf",
+          "axes": {},
+          "slope": 0.12285714285714286,
+          "xh": 490.0,
+          "cap": 700.0
+        },
+        {
+          "family": "Arimo",
+          "file": "Arimo-Italic[wght].ttf",
+          "axes": {
+            "wght": 400.0
+          },
+          "slope": 0.19446415897799857,
+          "xh": 528.3203125,
+          "cap": 687.98828125
+        },
+        {
+          "family": "Noto Sans",
+          "file": "NotoSans-Italic[wdth,wght].ttf",
+          "axes": {
+            "wght": 100.0,
+            "wdth": 100.0
+          },
+          "slope": 0.211484593837535,
+          "xh": 528.0,
+          "cap": 714.0
+        },
+        {
+          "family": "DM Sans",
+          "file": "DMSans-Italic[opsz,wght].ttf",
+          "axes": {
+            "opsz": 14.0,
+            "wght": 100.0
+          },
+          "slope": 0.17714285714285713,
+          "xh": 503.5035699901139,
+          "cap": 700.0
+        },
+        {
+          "family": "Raleway",
+          "file": "Raleway-Italic[wght].ttf",
+          "axes": {
+            "wght": 100.0
+          },
+          "slope": 0.21267605633802816,
+          "xh": 519.0,
+          "cap": 710.0
+        },
+        {
+          "family": "Nunito Sans",
+          "file": "NunitoSans-Italic[YTLC,opsz,wdth,wght].ttf",
+          "axes": {
+            "wght": 200.0,
+            "wdth": 100.0,
+            "opsz": 12.0,
+            "YTLC": 500.0
+          },
+          "slope": 0.15886524822695036,
+          "xh": 484.0,
+          "cap": 705.0
+        },
+        {
+          "family": "Rubik",
+          "file": "Rubik-Italic[wght].ttf",
+          "axes": {
+            "wght": 300.0
+          },
+          "slope": 0.21221374045801528,
+          "xh": 520.0,
+          "cap": 700.0
+        },
+        {
+          "family": "Plus Jakarta Sans",
+          "file": "PlusJakartaSans-Italic[wght].ttf",
+          "axes": {
+            "wght": 200.0
+          },
+          "slope": 0.1395973154362416,
+          "xh": 526.0,
+          "cap": 745.0
+        }
+      ],
+      "meanSlope": 0.1808821719210472,
+      "influence": {
+        "Roboto": 0.07142857142857142,
+        "Open Sans": 0.07142857142857142,
+        "Google Sans": 0.07142857142857142,
+        "Inter": 0.07142857142857142,
+        "Montserrat": 0.07142857142857142,
+        "Poppins": 0.07142857142857142,
+        "Lato": 0.07142857142857142,
+        "Arimo": 0.07142857142857142,
+        "Noto Sans": 0.07142857142857142,
+        "DM Sans": 0.07142857142857142,
+        "Raleway": 0.07142857142857142,
+        "Nunito Sans": 0.07142857142857142,
+        "Rubik": 0.07142857142857142,
+        "Plus Jakarta Sans": 0.07142857142857142
+      }
+    },
+    {
+      "xh": 521.2576834098788,
+      "cap": 709.6665736607143,
+      "italic": 1,
+      "weight": 200,
+      "members": [
+        {
+          "family": "Roboto",
+          "file": "Roboto-Italic[wdth,wght].ttf",
+          "axes": {
+            "wght": 200.0,
+            "wdth": 100.0
+          },
+          "slope": 0.1723806261235225,
+          "xh": 528.7136344461233,
+          "cap": 710.9375
+        },
+        {
+          "family": "Open Sans",
+          "file": "OpenSans-Italic[wdth,wght].ttf",
+          "axes": {
+            "wght": 300.0,
+            "wdth": 100.0
+          },
+          "slope": 0.21169630642954856,
+          "xh": 530.76171875,
+          "cap": 713.8671875
+        },
+        {
+          "family": "Google Sans",
+          "file": "GoogleSans-Italic[GRAD,opsz,wght].ttf",
+          "axes": {
+            "opsz": 17.0,
+            "wght": 400.0,
+            "GRAD": 0.0
+          },
+          "slope": 0.17597765363128492,
+          "xh": 526.0,
+          "cap": 716.0
+        },
+        {
+          "family": "Inter",
+          "file": "Inter-Italic[opsz,wght].ttf",
+          "axes": {
+            "opsz": 14.0,
+            "wght": 200.0
+          },
+          "slope": 0.16577181208053693,
+          "xh": 545.8984375,
+          "cap": 727.5390625
+        },
+        {
+          "family": "Montserrat",
+          "file": "Montserrat-Italic[wght].ttf",
+          "axes": {
+            "wght": 200.0
+          },
+          "slope": 0.2,
+          "xh": 519.1668063704946,
+          "cap": 700.0
+        },
+        {
+          "family": "Poppins",
+          "file": "Poppins-ExtraLightItalic.ttf",
+          "axes": {},
+          "slope": 0.17806267806267806,
+          "xh": 543.0,
+          "cap": 702.0
+        },
+        {
+          "family": "Lato",
+          "file": "Lato-ExtraLightItalic.ttf",
+          "axes": {},
+          "slope": 0.12304409672830725,
+          "xh": 493.0,
+          "cap": 703.0
+        },
+        {
+          "family": "Arimo",
+          "file": "Arimo-Italic[wght].ttf",
+          "axes": {
+            "wght": 400.0
+          },
+          "slope": 0.19446415897799857,
+          "xh": 528.3203125,
+          "cap": 687.98828125
+        },
+        {
+          "family": "Noto Sans",
+          "file": "NotoSans-Italic[wdth,wght].ttf",
+          "axes": {
+            "wght": 200.0,
+            "wdth": 100.0
+          },
+          "slope": 0.211484593837535,
+          "xh": 529.6251449408031,
+          "cap": 714.0
+        },
+        {
+          "family": "DM Sans",
+          "file": "DMSans-Italic[opsz,wght].ttf",
+          "axes": {
+            "opsz": 14.0,
+            "wght": 200.0
+          },
+          "slope": 0.17687502615576886,
+          "xh": 503.5035699901139,
+          "cap": 700.0
+        },
+        {
+          "family": "Raleway",
+          "file": "Raleway-Italic[wght].ttf",
+          "axes": {
+            "wght": 200.0
+          },
+          "slope": 0.21267605633802816,
+          "xh": 519.617943240769,
+          "cap": 710.0
+        },
+        {
+          "family": "Nunito Sans",
+          "file": "NunitoSans-Italic[YTLC,opsz,wdth,wght].ttf",
+          "axes": {
+            "wght": 200.0,
+            "wdth": 100.0,
+            "opsz": 12.0,
+            "YTLC": 500.0
+          },
+          "slope": 0.15886524822695036,
+          "xh": 484.0,
+          "cap": 705.0
+        },
+        {
+          "family": "Rubik",
+          "file": "Rubik-Italic[wght].ttf",
+          "axes": {
+            "wght": 300.0
+          },
+          "slope": 0.21221374045801528,
+          "xh": 520.0,
+          "cap": 700.0
+        },
+        {
+          "family": "Plus Jakarta Sans",
+          "file": "PlusJakartaSans-Italic[wght].ttf",
+          "axes": {
+            "wght": 200.0
+          },
+          "slope": 0.1395973154362416,
+          "xh": 526.0,
+          "cap": 745.0
+        }
+      ],
+      "meanSlope": 0.18093637946331542,
+      "influence": {
+        "Roboto": 0.07142857142857142,
+        "Open Sans": 0.07142857142857142,
+        "Google Sans": 0.07142857142857142,
+        "Inter": 0.07142857142857142,
+        "Montserrat": 0.07142857142857142,
+        "Poppins": 0.07142857142857142,
+        "Lato": 0.07142857142857142,
+        "Arimo": 0.07142857142857142,
+        "Noto Sans": 0.07142857142857142,
+        "DM Sans": 0.07142857142857142,
+        "Raleway": 0.07142857142857142,
+        "Nunito Sans": 0.07142857142857142,
+        "Rubik": 0.07142857142857142,
+        "Plus Jakarta Sans": 0.07142857142857142
+      }
+    },
+    {
+      "xh": 522.6440383536568,
+      "cap": 709.7737165178571,
+      "italic": 1,
+      "weight": 300,
+      "members": [
+        {
+          "family": "Roboto",
+          "file": "Roboto-Italic[wdth,wght].ttf",
+          "axes": {
+            "wght": 300.0,
+            "wdth": 100.0
+          },
+          "slope": 0.17290518776351818,
+          "xh": 528.5644622297496,
+          "cap": 710.9375
+        },
+        {
+          "family": "Open Sans",
+          "file": "OpenSans-Italic[wdth,wght].ttf",
+          "axes": {
+            "wght": 300.0,
+            "wdth": 100.0
+          },
+          "slope": 0.21169630642954856,
+          "xh": 530.76171875,
+          "cap": 713.8671875
+        },
+        {
+          "family": "Google Sans",
+          "file": "GoogleSans-Italic[GRAD,opsz,wght].ttf",
+          "axes": {
+            "opsz": 17.0,
+            "wght": 400.0,
+            "GRAD": 0.0
+          },
+          "slope": 0.17597765363128492,
+          "xh": 526.0,
+          "cap": 716.0
+        },
+        {
+          "family": "Inter",
+          "file": "Inter-Italic[opsz,wght].ttf",
+          "axes": {
+            "opsz": 14.0,
+            "wght": 300.0
+          },
+          "slope": 0.1657718120805369,
+          "xh": 545.8984375,
+          "cap": 727.5390625
+        },
+        {
+          "family": "Montserrat",
+          "file": "Montserrat-Italic[wght].ttf",
+          "axes": {
+            "wght": 300.0
+          },
+          "slope": 0.2,
+          "xh": 522.0,
+          "cap": 700.0
+        },
+        {
+          "family": "Poppins",
+          "file": "Poppins-LightItalic.ttf",
+          "axes": {},
+          "slope": 0.17668097281831188,
+          "xh": 546.0,
+          "cap": 699.0
+        },
+        {
+          "family": "Lato",
+          "file": "Lato-LightItalic.ttf",
+          "axes": {},
+          "slope": 0.12296819787985866,
+          "xh": 497.5,
+          "cap": 707.5
+        },
+        {
+          "family": "Arimo",
+          "file": "Arimo-Italic[wght].ttf",
+          "axes": {
+            "wght": 400.0
+          },
+          "slope": 0.19446415897799857,
+          "xh": 528.3203125,
+          "cap": 687.98828125
+        },
+        {
+          "family": "Noto Sans",
+          "file": "NotoSans-Italic[wdth,wght].ttf",
+          "axes": {
+            "wght": 300.0,
+            "wdth": 100.0
+          },
+          "slope": 0.211484593837535,
+          "xh": 531.9998550591969,
+          "cap": 714.0
+        },
+        {
+          "family": "DM Sans",
+          "file": "DMSans-Italic[opsz,wght].ttf",
+          "axes": {
+            "opsz": 14.0,
+            "wght": 300.0
+          },
+          "slope": 0.17660724420102092,
+          "xh": 503.5035699901139,
+          "cap": 700.0
+        },
+        {
+          "family": "Raleway",
+          "file": "Raleway-Italic[wght].ttf",
+          "axes": {
+            "wght": 300.0
+          },
+          "slope": 0.21267605633802816,
+          "xh": 520.3237717424473,
+          "cap": 710.0
+        },
+        {
+          "family": "Nunito Sans",
+          "file": "NunitoSans-Italic[YTLC,opsz,wdth,wght].ttf",
+          "axes": {
+            "wght": 300.0,
+            "wdth": 100.0,
+            "opsz": 12.0,
+            "YTLC": 500.0
+          },
+          "slope": 0.15886524822695036,
+          "xh": 485.1444091796875,
+          "cap": 705.0
+        },
+        {
+          "family": "Rubik",
+          "file": "Rubik-Italic[wght].ttf",
+          "axes": {
+            "wght": 300.0
+          },
+          "slope": 0.21221374045801528,
+          "xh": 520.0,
+          "cap": 700.0
+        },
+        {
+          "family": "Plus Jakarta Sans",
+          "file": "PlusJakartaSans-Italic[wght].ttf",
+          "axes": {
+            "wght": 300.0
+          },
+          "slope": 0.1395973154362416,
+          "xh": 531.0,
+          "cap": 745.0
+        }
+      ],
+      "meanSlope": 0.18085060629134636,
+      "influence": {
+        "Roboto": 0.07142857142857142,
+        "Open Sans": 0.07142857142857142,
+        "Google Sans": 0.07142857142857142,
+        "Inter": 0.07142857142857142,
+        "Montserrat": 0.07142857142857142,
+        "Poppins": 0.07142857142857142,
+        "Lato": 0.07142857142857142,
+        "Arimo": 0.07142857142857142,
+        "Noto Sans": 0.07142857142857142,
+        "DM Sans": 0.07142857142857142,
+        "Raleway": 0.07142857142857142,
+        "Nunito Sans": 0.07142857142857142,
+        "Rubik": 0.07142857142857142,
+        "Plus Jakarta Sans": 0.07142857142857142
+      }
+    },
+    {
+      "xh": 524.761766736571,
+      "cap": 710.2737165178571,
+      "italic": 1,
+      "weight": 400,
+      "members": [
+        {
+          "family": "Roboto",
+          "file": "Roboto-Italic[wdth,wght].ttf",
+          "axes": {
+            "wght": 400.0,
+            "wdth": 100.0
+          },
+          "slope": 0.17376373626373626,
+          "xh": 528.3203125,
+          "cap": 710.9375
+        },
+        {
+          "family": "Open Sans",
+          "file": "OpenSans-Italic[wdth,wght].ttf",
+          "axes": {
+            "wght": 400.0,
+            "wdth": 100.0
+          },
+          "slope": 0.21135430916552667,
+          "xh": 535.15625,
+          "cap": 713.8671875
+        },
+        {
+          "family": "Google Sans",
+          "file": "GoogleSans-Italic[GRAD,opsz,wght].ttf",
+          "axes": {
+            "opsz": 17.0,
+            "wght": 400.0,
+            "GRAD": 0.0
+          },
+          "slope": 0.17597765363128492,
+          "xh": 526.0,
+          "cap": 716.0
+        },
+        {
+          "family": "Inter",
+          "file": "Inter-Italic[opsz,wght].ttf",
+          "axes": {
+            "opsz": 14.0,
+            "wght": 400.0
+          },
+          "slope": 0.1657718120805369,
+          "xh": 545.8984375,
+          "cap": 727.5390625
+        },
+        {
+          "family": "Montserrat",
+          "file": "Montserrat-Italic[wght].ttf",
+          "axes": {
+            "wght": 400.0
+          },
+          "slope": 0.2,
+          "xh": 525.4995808885163,
+          "cap": 700.0
+        },
+        {
+          "family": "Poppins",
+          "file": "Poppins-Italic.ttf",
+          "axes": {},
+          "slope": 0.17718794835007173,
+          "xh": 548.0,
+          "cap": 697.0
+        },
+        {
+          "family": "Lato",
+          "file": "Lato-Italic.ttf",
+          "axes": {},
+          "slope": 0.12316817864619678,
+          "xh": 506.5,
+          "cap": 716.5
+        },
+        {
+          "family": "Arimo",
+          "file": "Arimo-Italic[wght].ttf",
+          "axes": {
+            "wght": 400.0
+          },
+          "slope": 0.19446415897799857,
+          "xh": 528.3203125,
+          "cap": 687.98828125
+        },
+        {
+          "family": "Noto Sans",
+          "file": "NotoSans-Italic[wdth,wght].ttf",
+          "axes": {
+            "wght": 400.0,
+            "wdth": 100.0
+          },
+          "slope": 0.211484593837535,
+          "xh": 536.0,
+          "cap": 714.0
+        },
+        {
+          "family": "DM Sans",
+          "file": "DMSans-Italic[opsz,wght].ttf",
+          "axes": {
+            "opsz": 14.0,
+            "wght": 400.0
+          },
+          "slope": 0.17660722785690747,
+          "xh": 503.5035699901139,
+          "cap": 700.0
+        },
+        {
+          "family": "Raleway",
+          "file": "Raleway-Italic[wght].ttf",
+          "axes": {
+            "wght": 400.0
+          },
+          "slope": 0.21267605633802816,
+          "xh": 521.1170277693012,
+          "cap": 710.0
+        },
+        {
+          "family": "Nunito Sans",
+          "file": "NunitoSans-Italic[YTLC,opsz,wdth,wght].ttf",
+          "axes": {
+            "wght": 400.0,
+            "wdth": 100.0,
+            "opsz": 12.0,
+            "YTLC": 500.0
+          },
+          "slope": 0.15886524822695036,
+          "xh": 486.3492431640625,
+          "cap": 705.0
+        },
+        {
+          "family": "Rubik",
+          "file": "Rubik-Italic[wght].ttf",
+          "axes": {
+            "wght": 400.0
+          },
+          "slope": 0.21247485563533625,
+          "xh": 520.0,
+          "cap": 700.0
+        },
+        {
+          "family": "Plus Jakarta Sans",
+          "file": "PlusJakartaSans-Italic[wght].ttf",
+          "axes": {
+            "wght": 400.0
+          },
+          "slope": 0.1395973154362416,
+          "xh": 536.0,
+          "cap": 745.0
+        }
+      ],
+      "meanSlope": 0.18095664960331076,
+      "influence": {
+        "Roboto": 0.07142857142857142,
+        "Open Sans": 0.07142857142857142,
+        "Google Sans": 0.07142857142857142,
+        "Inter": 0.07142857142857142,
+        "Montserrat": 0.07142857142857142,
+        "Poppins": 0.07142857142857142,
+        "Lato": 0.07142857142857142,
+        "Arimo": 0.07142857142857142,
+        "Noto Sans": 0.07142857142857142,
+        "DM Sans": 0.07142857142857142,
+        "Raleway": 0.07142857142857142,
+        "Nunito Sans": 0.07142857142857142,
+        "Rubik": 0.07142857142857142,
+        "Plus Jakarta Sans": 0.07142857142857142
+      }
+    },
+    {
+      "xh": 526.0759587753233,
+      "cap": 710.2380022321429,
+      "italic": 1,
+      "weight": 500,
+      "members": [
+        {
+          "family": "Roboto",
+          "file": "Roboto-Italic[wdth,wght].ttf",
+          "axes": {
+            "wght": 500.0,
+            "wdth": 100.0
+          },
+          "slope": 0.17363758647516658,
+          "xh": 528.3203125,
+          "cap": 710.9375
+        },
+        {
+          "family": "Open Sans",
+          "file": "OpenSans-Italic[wdth,wght].ttf",
+          "axes": {
+            "wght": 500.0,
+            "wdth": 100.0
+          },
+          "slope": 0.21135430916552667,
+          "xh": 537.841796875,
+          "cap": 713.8671875
+        },
+        {
+          "family": "Google Sans",
+          "file": "GoogleSans-Italic[GRAD,opsz,wght].ttf",
+          "axes": {
+            "opsz": 17.0,
+            "wght": 500.0,
+            "GRAD": 0.0
+          },
+          "slope": 0.17597765363128492,
+          "xh": 526.0,
+          "cap": 716.0
+        },
+        {
+          "family": "Inter",
+          "file": "Inter-Italic[opsz,wght].ttf",
+          "axes": {
+            "opsz": 14.0,
+            "wght": 500.0
+          },
+          "slope": 0.1657718120805369,
+          "xh": 545.8984375,
+          "cap": 727.5390625
+        },
+        {
+          "family": "Montserrat",
+          "file": "Montserrat-Italic[wght].ttf",
+          "axes": {
+            "wght": 500.0
+          },
+          "slope": 0.2,
+          "xh": 529.6676445934619,
+          "cap": 700.0
+        },
+        {
+          "family": "Poppins",
+          "file": "Poppins-MediumItalic.ttf",
+          "axes": {},
+          "slope": 0.17697841726618704,
+          "xh": 551.0,
+          "cap": 695.0
+        },
+        {
+          "family": "Lato",
+          "file": "Lato-MediumItalic.ttf",
+          "axes": {},
+          "slope": 0.12291086350974931,
+          "xh": 508.0,
+          "cap": 718.0
+        },
+        {
+          "family": "Arimo",
+          "file": "Arimo-Italic[wght].ttf",
+          "axes": {
+            "wght": 500.0
+          },
+          "slope": 0.19434587177667378,
+          "xh": 528.3203125,
+          "cap": 687.98828125
+        },
+        {
+          "family": "Noto Sans",
+          "file": "NotoSans-Italic[wdth,wght].ttf",
+          "axes": {
+            "wght": 500.0,
+            "wdth": 100.0
+          },
+          "slope": 0.211484593837535,
+          "xh": 539.059688739701,
+          "cap": 714.0
+        },
+        {
+          "family": "DM Sans",
+          "file": "DMSans-Italic[opsz,wght].ttf",
+          "axes": {
+            "opsz": 14.0,
+            "wght": 500.0
+          },
+          "slope": 0.17670571748455097,
+          "xh": 503.5035699901139,
+          "cap": 700.0
+        },
+        {
+          "family": "Raleway",
+          "file": "Raleway-Italic[wght].ttf",
+          "axes": {
+            "wght": 500.0
+          },
+          "slope": 0.21267605633802816,
+          "xh": 522.0,
+          "cap": 710.0
+        },
+        {
+          "family": "Nunito Sans",
+          "file": "NunitoSans-Italic[YTLC,opsz,wdth,wght].ttf",
+          "axes": {
+            "wght": 500.0,
+            "wdth": 100.0,
+            "opsz": 12.0,
+            "YTLC": 500.0
+          },
+          "slope": 0.15886524822695036,
+          "xh": 486.95166015625,
+          "cap": 705.0
+        },
+        {
+          "family": "Rubik",
+          "file": "Rubik-Italic[wght].ttf",
+          "axes": {
+            "wght": 500.0
+          },
+          "slope": 0.21278128771151592,
+          "xh": 520.0,
+          "cap": 700.0
+        },
+        {
+          "family": "Plus Jakarta Sans",
+          "file": "PlusJakartaSans-Italic[wght].ttf",
+          "axes": {
+            "wght": 500.0
+          },
+          "slope": 0.1395973154362416,
+          "xh": 538.5,
+          "cap": 745.0
+        }
+      ],
+      "meanSlope": 0.18093476663856767,
+      "influence": {
+        "Roboto": 0.07142857142857142,
+        "Open Sans": 0.07142857142857142,
+        "Google Sans": 0.07142857142857142,
+        "Inter": 0.07142857142857142,
+        "Montserrat": 0.07142857142857142,
+        "Poppins": 0.07142857142857142,
+        "Lato": 0.07142857142857142,
+        "Arimo": 0.07142857142857142,
+        "Noto Sans": 0.07142857142857142,
+        "DM Sans": 0.07142857142857142,
+        "Raleway": 0.07142857142857142,
+        "Nunito Sans": 0.07142857142857142,
+        "Rubik": 0.07142857142857142,
+        "Plus Jakarta Sans": 0.07142857142857142
+      }
+    },
+    {
+      "xh": 527.4561438434475,
+      "cap": 710.5951450892857,
+      "italic": 1,
+      "weight": 600,
+      "members": [
+        {
+          "family": "Roboto",
+          "file": "Roboto-Italic[wdth,wght].ttf",
+          "axes": {
+            "wght": 600.0,
+            "wdth": 100.0
+          },
+          "slope": 0.17358432623395254,
+          "xh": 528.3203125,
+          "cap": 710.9375
+        },
+        {
+          "family": "Open Sans",
+          "file": "OpenSans-Italic[wdth,wght].ttf",
+          "axes": {
+            "wght": 600.0,
+            "wdth": 100.0
+          },
+          "slope": 0.21135430916552667,
+          "xh": 540.52734375,
+          "cap": 713.8671875
+        },
+        {
+          "family": "Google Sans",
+          "file": "GoogleSans-Italic[GRAD,opsz,wght].ttf",
+          "axes": {
+            "opsz": 17.0,
+            "wght": 600.0,
+            "GRAD": 0.0
+          },
+          "slope": 0.1759776536312849,
+          "xh": 526.0,
+          "cap": 716.0
+        },
+        {
+          "family": "Inter",
+          "file": "Inter-Italic[opsz,wght].ttf",
+          "axes": {
+            "opsz": 14.0,
+            "wght": 600.0
+          },
+          "slope": 0.1657718120805369,
+          "xh": 545.8984375,
+          "cap": 727.5390625
+        },
+        {
+          "family": "Montserrat",
+          "file": "Montserrat-Italic[wght].ttf",
+          "axes": {
+            "wght": 600.0
+          },
+          "slope": 0.2,
+          "xh": 533.9396271406894,
+          "cap": 700.0
+        },
+        {
+          "family": "Poppins",
+          "file": "Poppins-SemiBoldItalic.ttf",
+          "axes": {},
+          "slope": 0.17693409742120345,
+          "xh": 554.0,
+          "cap": 698.0
+        },
+        {
+          "family": "Lato",
+          "file": "Lato-SemiBoldItalic.ttf",
+          "axes": {},
+          "slope": 0.1232638888888889,
+          "xh": 510.0,
+          "cap": 720.0
+        },
+        {
+          "family": "Arimo",
+          "file": "Arimo-Italic[wght].ttf",
+          "axes": {
+            "wght": 600.0
+          },
+          "slope": 0.19422758457534894,
+          "xh": 528.3203125,
+          "cap": 687.98828125
+        },
+        {
+          "family": "Noto Sans",
+          "file": "NotoSans-Italic[wdth,wght].ttf",
+          "axes": {
+            "wght": 600.0,
+            "wdth": 100.0
+          },
+          "slope": 0.211484593837535,
+          "xh": 542.45966796875,
+          "cap": 714.0
+        },
+        {
+          "family": "DM Sans",
+          "file": "DMSans-Italic[opsz,wght].ttf",
+          "axes": {
+            "opsz": 14.0,
+            "wght": 600.0
+          },
+          "slope": 0.17682889235775245,
+          "xh": 503.5035699901139,
+          "cap": 700.0
+        },
+        {
+          "family": "Raleway",
+          "file": "Raleway-Italic[wght].ttf",
+          "axes": {
+            "wght": 600.0
+          },
+          "slope": 0.21267605633802816,
+          "xh": 522.8626653102747,
+          "cap": 710.0
+        },
+        {
+          "family": "Nunito Sans",
+          "file": "NunitoSans-Italic[YTLC,opsz,wdth,wght].ttf",
+          "axes": {
+            "wght": 600.0,
+            "wdth": 100.0,
+            "opsz": 12.0,
+            "YTLC": 500.0
+          },
+          "slope": 0.15886524822695036,
+          "xh": 487.5540771484375,
+          "cap": 705.0
+        },
+        {
+          "family": "Rubik",
+          "file": "Rubik-Italic[wght].ttf",
+          "axes": {
+            "wght": 600.0
+          },
+          "slope": 0.2129307700197833,
+          "xh": 520.0,
+          "cap": 700.0
+        },
+        {
+          "family": "Plus Jakarta Sans",
+          "file": "PlusJakartaSans-Italic[wght].ttf",
+          "axes": {
+            "wght": 600.0
+          },
+          "slope": 0.1395973154362416,
+          "xh": 541.0,
+          "cap": 745.0
+        }
+      ],
+      "meanSlope": 0.18096403915807383,
+      "influence": {
+        "Roboto": 0.07142857142857142,
+        "Open Sans": 0.07142857142857142,
+        "Google Sans": 0.07142857142857142,
+        "Inter": 0.07142857142857142,
+        "Montserrat": 0.07142857142857142,
+        "Poppins": 0.07142857142857142,
+        "Lato": 0.07142857142857142,
+        "Arimo": 0.07142857142857142,
+        "Noto Sans": 0.07142857142857142,
+        "DM Sans": 0.07142857142857142,
+        "Raleway": 0.07142857142857142,
+        "Nunito Sans": 0.07142857142857142,
+        "Rubik": 0.07142857142857142,
+        "Plus Jakarta Sans": 0.07142857142857142
+      }
+    },
+    {
+      "xh": 529.2545720574633,
+      "cap": 711.0951450892857,
+      "italic": 1,
+      "weight": 700,
+      "members": [
+        {
+          "family": "Roboto",
+          "file": "Roboto-Italic[wdth,wght].ttf",
+          "axes": {
+            "wght": 700.0,
+            "wdth": 100.0
+          },
+          "slope": 0.1735310539336148,
+          "xh": 528.3203125,
+          "cap": 710.9375
+        },
+        {
+          "family": "Open Sans",
+          "file": "OpenSans-Italic[wdth,wght].ttf",
+          "axes": {
+            "wght": 700.0,
+            "wdth": 100.0
+          },
+          "slope": 0.21135430916552667,
+          "xh": 545.8984375,
+          "cap": 713.8671875
+        },
+        {
+          "family": "Google Sans",
+          "file": "GoogleSans-Italic[GRAD,opsz,wght].ttf",
+          "axes": {
+            "opsz": 17.0,
+            "wght": 700.0,
+            "GRAD": 0.0
+          },
+          "slope": 0.17597765363128492,
+          "xh": 526.0,
+          "cap": 716.0
+        },
+        {
+          "family": "Inter",
+          "file": "Inter-Italic[opsz,wght].ttf",
+          "axes": {
+            "opsz": 14.0,
+            "wght": 700.0
+          },
+          "slope": 0.1657718120805369,
+          "xh": 545.8984375,
+          "cap": 727.5390625
+        },
+        {
+          "family": "Montserrat",
+          "file": "Montserrat-Italic[wght].ttf",
+          "axes": {
+            "wght": 700.0
+          },
+          "slope": 0.2,
+          "xh": 537.9489486234555,
+          "cap": 700.0
+        },
+        {
+          "family": "Poppins",
+          "file": "Poppins-BoldItalic.ttf",
+          "axes": {},
+          "slope": 0.17663817663817663,
+          "xh": 558.0,
+          "cap": 702.0
+        },
+        {
+          "family": "Lato",
+          "file": "Lato-BoldItalic.ttf",
+          "axes": {},
+          "slope": 0.12309820193637622,
+          "xh": 513.0,
+          "cap": 723.0
+        },
+        {
+          "family": "Arimo",
+          "file": "Arimo-Italic[wght].ttf",
+          "axes": {
+            "wght": 700.0
+          },
+          "slope": 0.19410929737402413,
+          "xh": 528.3203125,
+          "cap": 687.98828125
+        },
+        {
+          "family": "Noto Sans",
+          "file": "NotoSans-Italic[wdth,wght].ttf",
+          "axes": {
+            "wght": 700.0,
+            "wdth": 100.0
+          },
+          "slope": 0.211484593837535,
+          "xh": 546.3701244737231,
+          "cap": 714.0
+        },
+        {
+          "family": "DM Sans",
+          "file": "DMSans-Italic[opsz,wght].ttf",
+          "axes": {
+            "opsz": 14.0,
+            "wght": 700.0
+          },
+          "slope": 0.17692120391051225,
+          "xh": 503.5035699901139,
+          "cap": 700.0
+        },
+        {
+          "family": "Raleway",
+          "file": "Raleway-Italic[wght].ttf",
+          "axes": {
+            "wght": 700.0
+          },
+          "slope": 0.21267605633802816,
+          "xh": 523.8038657171924,
+          "cap": 710.0
+        },
+        {
+          "family": "Nunito Sans",
+          "file": "NunitoSans-Italic[YTLC,opsz,wdth,wght].ttf",
+          "axes": {
+            "wght": 700.0,
+            "wdth": 100.0,
+            "opsz": 12.0,
+            "YTLC": 500.0
+          },
+          "slope": 0.15886524822695036,
+          "xh": 489.0,
+          "cap": 705.0
+        },
+        {
+          "family": "Rubik",
+          "file": "Rubik-Italic[wght].ttf",
+          "axes": {
+            "wght": 700.0
+          },
+          "slope": 0.2130894897382355,
+          "xh": 520.0,
+          "cap": 700.0
+        },
+        {
+          "family": "Plus Jakarta Sans",
+          "file": "PlusJakartaSans-Italic[wght].ttf",
+          "axes": {
+            "wght": 700.0
+          },
+          "slope": 0.1395973154362416,
+          "xh": 543.5,
+          "cap": 745.0
+        }
+      ],
+      "meanSlope": 0.18093674373193167,
+      "influence": {
+        "Roboto": 0.07142857142857142,
+        "Open Sans": 0.07142857142857142,
+        "Google Sans": 0.07142857142857142,
+        "Inter": 0.07142857142857142,
+        "Montserrat": 0.07142857142857142,
+        "Poppins": 0.07142857142857142,
+        "Lato": 0.07142857142857142,
+        "Arimo": 0.07142857142857142,
+        "Noto Sans": 0.07142857142857142,
+        "DM Sans": 0.07142857142857142,
+        "Raleway": 0.07142857142857142,
+        "Nunito Sans": 0.07142857142857142,
+        "Rubik": 0.07142857142857142,
+        "Plus Jakarta Sans": 0.07142857142857142
+      }
+    },
+    {
+      "xh": 531.2806935394887,
+      "cap": 711.7022879464286,
+      "italic": 1,
+      "weight": 800,
+      "members": [
+        {
+          "family": "Roboto",
+          "file": "Roboto-Italic[wdth,wght].ttf",
+          "axes": {
+            "wght": 800.0,
+            "wdth": 100.0
+          },
+          "slope": 0.17347570228063058,
+          "xh": 528.3203125,
+          "cap": 710.9375
+        },
+        {
+          "family": "Open Sans",
+          "file": "OpenSans-Italic[wdth,wght].ttf",
+          "axes": {
+            "wght": 800.0,
+            "wdth": 100.0
+          },
+          "slope": 0.21169630642954856,
+          "xh": 553.22265625,
+          "cap": 713.8671875
+        },
+        {
+          "family": "Google Sans",
+          "file": "GoogleSans-Italic[GRAD,opsz,wght].ttf",
+          "axes": {
+            "opsz": 17.0,
+            "wght": 700.0,
+            "GRAD": 0.0
+          },
+          "slope": 0.17597765363128492,
+          "xh": 526.0,
+          "cap": 716.0
+        },
+        {
+          "family": "Inter",
+          "file": "Inter-Italic[opsz,wght].ttf",
+          "axes": {
+            "opsz": 14.0,
+            "wght": 800.0
+          },
+          "slope": 0.1657718120805369,
+          "xh": 545.8984375,
+          "cap": 727.5390625
+        },
+        {
+          "family": "Montserrat",
+          "file": "Montserrat-Italic[wght].ttf",
+          "axes": {
+            "wght": 800.0
+          },
+          "slope": 0.2,
+          "xh": 542.3452200303491,
+          "cap": 700.0
+        },
+        {
+          "family": "Poppins",
+          "file": "Poppins-ExtraBoldItalic.ttf",
+          "axes": {},
+          "slope": 0.17659574468085107,
+          "xh": 561.0,
+          "cap": 705.0
+        },
+        {
+          "family": "Lato",
+          "file": "Lato-ExtraBoldItalic.ttf",
+          "axes": {},
+          "slope": 0.12354152367879204,
+          "xh": 518.5,
+          "cap": 728.5
+        },
+        {
+          "family": "Arimo",
+          "file": "Arimo-Italic[wght].ttf",
+          "axes": {
+            "wght": 700.0
+          },
+          "slope": 0.19410929737402413,
+          "xh": 528.3203125,
+          "cap": 687.98828125
+        },
+        {
+          "family": "Noto Sans",
+          "file": "NotoSans-Italic[wdth,wght].ttf",
+          "axes": {
+            "wght": 800.0,
+            "wdth": 100.0
+          },
+          "slope": 0.211484593837535,
+          "xh": 549.4298443698505,
+          "cap": 714.0
+        },
+        {
+          "family": "DM Sans",
+          "file": "DMSans-Italic[opsz,wght].ttf",
+          "axes": {
+            "opsz": 14.0,
+            "wght": 800.0
+          },
+          "slope": 0.1769519962202501,
+          "xh": 503.5035699901139,
+          "cap": 700.0
+        },
+        {
+          "family": "Raleway",
+          "file": "Raleway-Italic[wght].ttf",
+          "axes": {
+            "wght": 800.0
+          },
+          "slope": 0.21267605633802816,
+          "xh": 524.8231943031536,
+          "cap": 710.0
+        },
+        {
+          "family": "Nunito Sans",
+          "file": "NunitoSans-Italic[YTLC,opsz,wdth,wght].ttf",
+          "axes": {
+            "wght": 800.0,
+            "wdth": 100.0,
+            "opsz": 12.0,
+            "YTLC": 500.0
+          },
+          "slope": 0.15886524822695036,
+          "xh": 490.566162109375,
+          "cap": 705.0
+        },
+        {
+          "family": "Rubik",
+          "file": "Rubik-Italic[wght].ttf",
+          "axes": {
+            "wght": 800.0
+          },
+          "slope": 0.21335523853566812,
+          "xh": 520.0,
+          "cap": 700.0
+        },
+        {
+          "family": "Plus Jakarta Sans",
+          "file": "PlusJakartaSans-Italic[wght].ttf",
+          "axes": {
+            "wght": 800.0
+          },
+          "slope": 0.1395973154362416,
+          "xh": 546.0,
+          "cap": 745.0
+        }
+      ],
+      "meanSlope": 0.1810070349107387,
+      "influence": {
+        "Roboto": 0.07142857142857142,
+        "Open Sans": 0.07142857142857142,
+        "Google Sans": 0.07142857142857142,
+        "Inter": 0.07142857142857142,
+        "Montserrat": 0.07142857142857142,
+        "Poppins": 0.07142857142857142,
+        "Lato": 0.07142857142857142,
+        "Arimo": 0.07142857142857142,
+        "Noto Sans": 0.07142857142857142,
+        "DM Sans": 0.07142857142857142,
+        "Raleway": 0.07142857142857142,
+        "Nunito Sans": 0.07142857142857142,
+        "Rubik": 0.07142857142857142,
+        "Plus Jakarta Sans": 0.07142857142857142
+      }
+    },
+    {
+      "xh": 532.0684312688251,
+      "cap": 711.7022879464286,
+      "italic": 1,
+      "weight": 900,
+      "members": [
+        {
+          "family": "Roboto",
+          "file": "Roboto-Italic[wdth,wght].ttf",
+          "axes": {
+            "wght": 900.0,
+            "wdth": 100.0
+          },
+          "slope": 0.17342032967032966,
+          "xh": 528.3203125,
+          "cap": 710.9375
+        },
+        {
+          "family": "Open Sans",
+          "file": "OpenSans-Italic[wdth,wght].ttf",
+          "axes": {
+            "wght": 800.0,
+            "wdth": 100.0
+          },
+          "slope": 0.21169630642954856,
+          "xh": 553.22265625,
+          "cap": 713.8671875
+        },
+        {
+          "family": "Google Sans",
+          "file": "GoogleSans-Italic[GRAD,opsz,wght].ttf",
+          "axes": {
+            "opsz": 17.0,
+            "wght": 700.0,
+            "GRAD": 0.0
+          },
+          "slope": 0.17597765363128492,
+          "xh": 526.0,
+          "cap": 716.0
+        },
+        {
+          "family": "Inter",
+          "file": "Inter-Italic[opsz,wght].ttf",
+          "axes": {
+            "opsz": 14.0,
+            "wght": 900.0
+          },
+          "slope": 0.1657718120805369,
+          "xh": 545.8984375,
+          "cap": 727.5390625
+        },
+        {
+          "family": "Montserrat",
+          "file": "Montserrat-Italic[wght].ttf",
+          "axes": {
+            "wght": 900.0
+          },
+          "slope": 0.2,
+          "xh": 547.0,
+          "cap": 700.0
+        },
+        {
+          "family": "Poppins",
+          "file": "Poppins-BlackItalic.ttf",
+          "axes": {},
+          "slope": 0.1765536723163842,
+          "xh": 564.0,
+          "cap": 708.0
+        },
+        {
+          "family": "Lato",
+          "file": "Lato-BlackItalic.ttf",
+          "axes": {},
+          "slope": 0.1233631977946244,
+          "xh": 515.5,
+          "cap": 725.5
+        },
+        {
+          "family": "Arimo",
+          "file": "Arimo-Italic[wght].ttf",
+          "axes": {
+            "wght": 700.0
+          },
+          "slope": 0.19410929737402413,
+          "xh": 528.3203125,
+          "cap": 687.98828125
+        },
+        {
+          "family": "Noto Sans",
+          "file": "NotoSans-Italic[wdth,wght].ttf",
+          "axes": {
+            "wght": 900.0,
+            "wdth": 100.0
+          },
+          "slope": 0.211484593837535,
+          "xh": 553.0,
+          "cap": 714.0
+        },
+        {
+          "family": "DM Sans",
+          "file": "DMSans-Italic[opsz,wght].ttf",
+          "axes": {
+            "opsz": 14.0,
+            "wght": 900.0
+          },
+          "slope": 0.17701357520547578,
+          "xh": 503.5035699901139,
+          "cap": 700.0
+        },
+        {
+          "family": "Raleway",
+          "file": "Raleway-Italic[wght].ttf",
+          "axes": {
+            "wght": 900.0
+          },
+          "slope": 0.21267605633802816,
+          "xh": 526.0,
+          "cap": 710.0
+        },
+        {
+          "family": "Nunito Sans",
+          "file": "NunitoSans-Italic[YTLC,opsz,wdth,wght].ttf",
+          "axes": {
+            "wght": 900.0,
+            "wdth": 100.0,
+            "opsz": 12.0,
+            "YTLC": 500.0
+          },
+          "slope": 0.15886524822695036,
+          "xh": 492.1927490234375,
+          "cap": 705.0
+        },
+        {
+          "family": "Rubik",
+          "file": "Rubik-Italic[wght].ttf",
+          "axes": {
+            "wght": 900.0
+          },
+          "slope": 0.21362229102167182,
+          "xh": 520.0,
+          "cap": 700.0
+        },
+        {
+          "family": "Plus Jakarta Sans",
+          "file": "PlusJakartaSans-Italic[wght].ttf",
+          "axes": {
+            "wght": 800.0
+          },
+          "slope": 0.1395973154362416,
+          "xh": 546.0,
+          "cap": 745.0
+        }
+      ],
+      "meanSlope": 0.18101081066875968,
+      "influence": {
+        "Roboto": 0.07142857142857142,
+        "Open Sans": 0.07142857142857142,
+        "Google Sans": 0.07142857142857142,
+        "Inter": 0.07142857142857142,
+        "Montserrat": 0.07142857142857142,
+        "Poppins": 0.07142857142857142,
+        "Lato": 0.07142857142857142,
+        "Arimo": 0.07142857142857142,
+        "Noto Sans": 0.07142857142857142,
+        "DM Sans": 0.07142857142857142,
+        "Raleway": 0.07142857142857142,
+        "Nunito Sans": 0.07142857142857142,
+        "Rubik": 0.07142857142857142,
+        "Plus Jakarta Sans": 0.07142857142857142
+      }
+    }
+  ],
+  "corrections": {
+    "redrawn": "GgŒÆœæßÞ£",
+    "inherited": "ĞĠĢğġģ",
+    "marks": "ĢģĶķĻļŅņŖŗȘșȚțďťĽľ",
+    "numerators": "¹¼½"
+  },
+  "kernPairs": 18467
+}

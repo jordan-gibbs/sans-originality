@@ -1,0 +1,18 @@
+@font-face {
+  font-family: "Sans Originality";
+  src: url("./SansOriginality-VF.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 100 900;
+  font-stretch: 80% 120%;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Sans Originality";
+  src: url("./SansOriginality-VF.woff2") format("woff2");
+  font-style: italic;
+  font-weight: 100 900;
+  font-stretch: 80% 120%;
+  font-variation-settings: "ital" 1;
+  font-display: swap;
+}

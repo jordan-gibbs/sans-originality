@@ -1,0 +1,8 @@
+fonttools==4.62.1
+brotli==1.2.0
+numpy==1.26.4
+scipy==1.17.1
+shapely==2.1.2
+pillow==12.2.0
+uharfbuzz==0.56.2
+reportlab==4.4.10
