@@ -13,6 +13,7 @@ from fontTools.varLib.instancer import instantiateVariableFont, OverlapMode
 from PIL import ImageFont
 import uharfbuzz as hb
 
+from black_proof import write_proof
 from variable import FAMILY, TRAITS, OUT, STEM, VERSION
 from sources import ROOT
 
@@ -147,7 +148,13 @@ def run():
         assert check(tt, vf, ps, it, w, "ttf") == check(ot, vf, ps, it, w, "otf")
         static["ttf"][ps + ".ttf"] = tt
         static["otf"][ps + ".otf"] = ot
-    all_files = {**both, "README.txt": (ROOT / "src" / "install.txt").read_bytes()}
+    black = ROOT / "proofs" / "SansOriginality-900.pdf"
+    write_proof(static["ttf"], black, VERSION)
+    all_files = {
+        black.name: black.read_bytes(),
+        **both,
+        "README.txt": (ROOT / "src" / "install.txt").read_bytes(),
+    }
     for fmt, group in static.items():
         assert len(group) == 18
         archive("SansOriginality-" + fmt.upper() + ".zip", {**both, **group})
@@ -168,6 +175,7 @@ def run():
         OUT / (STEM + ".ttf"),
         OUT / (STEM + ".woff2"),
         ROOT / "proofs" / "SansOriginality-Specimen.pdf",
+        black,
         DIST / "SansOriginality.zip",
         DIST / "SansOriginality-TTF.zip",
         DIST / "SansOriginality-OTF.zip",

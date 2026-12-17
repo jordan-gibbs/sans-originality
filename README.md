@@ -2,7 +2,7 @@
 
 Sans Originality is the mathematical average of 16 of the most common sans fonts you see on the internet.
 
-[Try it](https://jordangibbs.xyz/sans-originality/) · [Download all formats](https://github.com/jordan-gibbs/sans-originality/releases/latest/download/SansOriginality.zip) · [See all 319 characters](proofs/SansOriginality-Specimen.pdf)
+[Try it](https://jordangibbs.xyz/sans-originality/) · [Download all formats](https://github.com/jordan-gibbs/sans-originality/releases/latest/download/SansOriginality.zip) · [Regular 400](proofs/SansOriginality-Specimen.pdf) · [Black 900 and italic](proofs/SansOriginality-900.pdf)
 
 Variable TTF and WOFF2. Weight 100–900, width 80–120%, upright to italic. Static TTF and OTF in 18 styles.
 
