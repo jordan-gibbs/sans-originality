@@ -11,6 +11,7 @@ import numpy as np
 from fontTools.cu2qu.cu2qu import curves_to_quadratic
 
 from geometry import area
+from heavy import refine as refine_heavy
 
 
 class Outline:
@@ -754,10 +755,12 @@ def correct(bank, panels, weights):
         base = "G" if c.isupper() else "g"
         mark = list(split(bank[c]))[1]
         bank[c] = join(replacements[base] + [mark])
+    refined = refine_accents(bank, masters)
     return {
         "redrawn": "".join(replacements),
         "inherited": "ĞĠĢğġģ",
         "marks": marks,
         "numerators": fractions,
-        "accents": refine_accents(bank, masters),
+        "accents": refined,
+        "heavy": refine_heavy(bank, masters, panels),
     }

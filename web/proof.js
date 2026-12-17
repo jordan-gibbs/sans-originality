@@ -3,8 +3,9 @@
   const el = name => document.getElementById(name);
   const root = document.documentElement;
   const sample = el('sample'), measure = el('measure');
-  const samples = ['Sans Originality', 'Ångström', 'Kůň', 'São Paulo', 'Déjà vu', 'Gg Ææ Œœ ß', '0123456789'];
-  const axes = ['weight', 'width', 'italic'].map(el);
+  const samples = ['Sans Originality', 'Ångström', 'Sphinx of black quartz', 'Kůň', 'São Paulo', 'Déjà vu', 'Gg Ææ Œœ ß', '0123456789'];
+  const weight = el('weight'), spacing = el('spacing'), italic = el('italic');
+  const controls = [weight, spacing, italic];
   let example = 0, selected = 71, group = 0;
   const groups = window.proofCharacters;
   const entries = groups.flatMap(g => g.letters);
@@ -23,26 +24,26 @@
       }
       const box = sample.parentNode.clientWidth;
       const size = Math.min(mobile ? box * .27 : box * .18,
-          100 * box * (axes[2].valueAsNumber > 0 ? .951 : .985) / (width + 5));
+          100 * box * (italic.valueAsNumber > 0 ? .951 : .985) / (width + 5));
       sample.style.fontSize = Math.max(mobile ? 29 : 38, size) + 'px';
     });
   }
 
   function settings() {
-    for (const [i, input] of axes.entries()) {
+    for (const input of controls) {
       const v = input.valueAsNumber;
-      const text = input.value + (i ? '%' : '');
+      const text = input.value + (input === weight ? '' : '%');
       input.labels[0].querySelector('output').textContent = text;
-      input.setAttribute('aria-valuetext', text);
+      input.setAttribute('aria-valuetext', input === spacing ? text + ' of font size' : text);
       input.style.setProperty('--p', (v - input.min) / (input.max - input.min) * 100 + '%');
-      root.style.setProperty(['--w', '--d', '--i'][i], i === 2 ? v / 100 : v);
     }
-    const tight = Math.max(0, Math.min(1, (axes[0].valueAsNumber - 400) / 400));
-    root.style.setProperty('--tracking', (-.028 + .022 * tight) + 'em');
+    root.style.setProperty('--w', weight.value);
+    root.style.setProperty('--i', italic.valueAsNumber / 100);
+    root.style.setProperty('--tracking', spacing.valueAsNumber / 100 + 'em');
     fit();
     if (selected === 32 || selected === 160) space();
   }
-  for (const input of axes) input.addEventListener('input', settings);
+  for (const input of controls) input.addEventListener('input', settings);
   sample.addEventListener('input', fit);
   sample.addEventListener('keydown', e => {
     if (e.key === 'Escape') sample.blur();
@@ -65,7 +66,7 @@
     fit();
   });
   el('reset').addEventListener('click', () => {
-    for (const input of axes) input.value = input.defaultValue;
+    for (const input of controls) input.value = input.defaultValue;
     settings();
   });
   window.addEventListener('resize', fit);

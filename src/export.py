@@ -110,7 +110,7 @@ def check(data, base, ps, italic, weight, kind):
             assert font.getmask(chr(ch)).getbbox(), (ps, chr(ch))
     hbfont = hb.Font(hb.Face(data))
     buf = hb.Buffer()
-    buf.add_str("AVG To Gg Œuvre, Straße, Æsir. ½ Åå Ůů Įį Őő Čč")
+    buf.add_str("AVG To Gg Œuvre, Straße, Æsir. ½ Åå Ůů Įį Őő Čč SsȘș Qat 12347")
     buf.guess_segment_properties()
     hb.shape(hbfont, buf)
     assert all(g.codepoint for g in buf.glyph_infos)

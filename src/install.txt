@@ -1,4 +1,4 @@
-Sans Originality 1.001
+Sans Originality 1.002
 
 Desktop
 Install the variable TTF or one set of 18 static styles (TTF or OTF).

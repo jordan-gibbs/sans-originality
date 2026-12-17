@@ -4,7 +4,7 @@
   --dim:#625f58;
   --line:#cbc9c1;
   --red:#ff582d;
-  --w:400; --d:100; --i:0;
+  --w:400; --i:0; --tracking:0em;
 }
 * {box-sizing:border-box}
 html {scroll-behavior:smooth;scroll-padding-top:20px}
@@ -29,8 +29,8 @@ button svg,a svg {width:18px;height:18px;fill:none;stroke:currentColor;stroke-wi
 .text-link svg {width:15px;height:15px}
 .text-link:hover, .tools button:hover,#reset:hover,footer a:hover {text-decoration:underline;text-underline-offset:4px}
 .hero {padding:clamp(30px,3.8vw,72px) 0 clamp(26px,3.2vw,58px);position:relative}
-.variable {font-variation-settings:"wght" var(--w),"wdth" var(--d),"ital" var(--i)}
-#sample,#measure {font-size:13.5vw;letter-spacing:var(--tracking,-.028em);line-height:1.06;font-kerning:normal;padding-bottom:.065em}
+.variable {font-variation-settings:"wght" var(--w),"ital" var(--i)}
+#sample,#measure {font-size:13.5vw;letter-spacing:var(--tracking);line-height:1.06;font-kerning:normal;padding-bottom:.065em}
 #sample {display:block;margin-left:-.035em;cursor:text;caret-color:#e14219;outline:0;overflow-wrap:anywhere;white-space:pre-wrap}
 #sample:empty:before {content:"Your text";color:var(--dim)}
 #sample:focus-visible {box-shadow:0 2px 0 var(--red)}
