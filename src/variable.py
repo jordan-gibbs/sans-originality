@@ -22,7 +22,7 @@ import spacing
 from optical import RINGS, correct, place_ring
 
 STEM = "SansOriginality-VF"
-VERSION = "1.001"
+VERSION = "1.002"
 DATE = 3880310400
 TRAITS = dict(
     zip(

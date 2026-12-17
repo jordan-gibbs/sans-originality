@@ -2,7 +2,7 @@
 
 The [16 families](src/sources.json) came from the [22 most viewed Latin sans serifs](src/ranking.csv) on Google Fonts by 30-day views on December 17, 2026. Each family has equal weight. The italic uses the 14 families with italic files.
 
-The build aligns the baselines, x-heights and capitals, then averages corresponding outline points and advance widths. [Manual corrections](src/optical.py) preserve those widths.
+The build aligns the baselines, x-heights and capitals, then averages corresponding outline points and advance widths. [Manual corrections](src/optical.py) preserve those widths. The [heavy outlines](src/heavy.py) interpolate from the original Regular at 400 to the full correction at 600.
 
 ## Build
 

@@ -55,6 +55,23 @@ def check_ring(paths):
         return "ring too close to base"
 
 
+def check_terminals(glyph, glyf):
+    # Measure the normal distance of each quadratic control to its cut.
+    # One unit of rounding per coordinate is possible between masters.
+    coords, ends, flags = glyph.getCoordinates(glyf)
+    points = np.array(coords, dtype=float)[: ends[0] + 1]
+    on = (np.asarray(flags[: len(points)]) & 1).astype(bool)
+    corners = np.flatnonzero(on & (points[:, 1] > 100))
+    if len(corners) != 4:
+        return "unexpected S corners"
+    for a, b in corners.reshape(2, 2):
+        dx, dy = points[b] - points[a]
+        normal = np.array([-dy, dx])
+        deviation = (points[a : b + 1] - points[a]) @ normal
+        if abs(dx) < 70 or abs(deviation).max() > 2.0 * np.hypot(dx, dy):
+            return "bent S terminal"
+
+
 def check(item):
     path, w, d, it = item
     variable = open_face(path)
@@ -71,6 +88,10 @@ def check(item):
         t = Trace(gs)
         gs[name].draw(t)
         traces.append(t)
+        if w >= 600 and chr(c) in "SsŚśŠšŞşȘș":
+            problem = check_terminals(font["glyf"][name], font["glyf"])
+            if problem:
+                bad.append([chr(c), problem])
         if chr(c) in RINGS:
             problem = check_ring(t.paths)
             if problem:
@@ -131,6 +152,9 @@ def check(item):
         "kůň",
         "ÍÎÏĮ",
         "ŮŐŰ",
+        "Sans Originality",
+        "SsŚśŠšŞşȘș",
+        "Qatar 12347",
     ]:
         b = hb.Buffer()
         b.add_str(sample)
