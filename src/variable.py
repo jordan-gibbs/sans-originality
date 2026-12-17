@@ -19,9 +19,10 @@ from registration import panels, run
 from spline import read_glyph, glyph_object, weights
 from survey import LOCATIONS, repertoire, sample
 import spacing
-from optical import correct
+from optical import RINGS, correct, place_ring
 
 STEM = "SansOriginality-VF"
+VERSION = "1.001"
 DATE = 3880310400
 TRAITS = dict(
     zip(
@@ -90,9 +91,14 @@ def master(family, bank, names, j, wd, widths, xh, cap, slope):
     for ci, (c, name) in enumerate(names.items()):
         pts, flags, ends = bank[c]
         p = pts[j].copy()
+        body = p
+        if c in RINGS:
+            start = ends[-3] + 1 if len(ends) > 2 else 0
+            body = p[:start]
+            place_ring(p[start:], slope, cap, wd)
         if wd != 100:
-            x0 = slope * (p[:, 1] - cap / 2)
-            p[:, 0] = x0 + (p[:, 0] - x0) * (wd / 100)
+            x0 = slope * (body[:, 1] - cap / 2)
+            body[:, 0] = x0 + (body[:, 0] - x0) * (wd / 100)
         glyphs[name] = glyph_object(p, flags, ends)
         advances[name] = round(widths[ci] * 2 * wd / 100)
     f.setupGlyphOrder(list(glyphs))
@@ -108,8 +114,8 @@ def master(family, bank, names, j, wd, widths, xh, cap, slope):
             "styleName": "Regular",
             "fullName": family + " Regular",
             "psName": ps + "-Regular",
-            "uniqueFontIdentifier": f"1.000;NONE;{ps}-Regular",
-            "version": "Version 1.000",
+            "uniqueFontIdentifier": f"{VERSION};NONE;{ps}-Regular",
+            "version": f"Version {VERSION}",
             "copyright": notices,
             "licenseDescription": terms,
             "licenseInfoURL": "https://openfontlicense.org/",
@@ -140,7 +146,7 @@ def master(family, bank, names, j, wd, widths, xh, cap, slope):
     )
     f.setupPost(underlinePosition=-215, underlineThickness=104)
     f.setupMaxp()
-    f.font["head"].fontRevision = 1.0
+    f.font["head"].fontRevision = float(VERSION)
     f.font["head"].created = f.font["head"].modified = DATE
     f.font.recalcTimestamp = False
     return f.font
@@ -157,6 +163,9 @@ def compile_family(output=OUT, family=FAMILY, mix=None, finish=correct):
     doc = space()
     adjustments = []
     spaces = {}
+    ring = np.array([c in RINGS for c in names])
+    ring_pairs = ring[:, None] | ring[None, :]
+    widths = (100, 80, 120)
     for j, (italic, weight) in enumerate(LOCATIONS):
         group = ps[j]
         w = influences[j]
@@ -178,22 +187,28 @@ def compile_family(output=OUT, family=FAMILY, mix=None, finish=correct):
             location={"Weight": weight, "Width": 100, "Italic": italic},
             styleMapStyleName="italic" if italic else "regular",
         )
-        for width in (100, 80, 120):
+        for width in widths:
             f = master(family, bank, names, j, width, advances, info["xh"], info["cap"], slope)
+            # Only circular marks keep their diameter when the width changes.
+            # Measure those pairs on the actual outlines of each width master.
+            mean, clearance = spacing.positions(f, names, group, w)
             if width == 100:
-                spaces[italic, weight] = spacing.positions(f, names, group, w)
+                normal = clearance
+            lower = np.where(ring_pairs, clearance, normal * (width / 100))
+            spaces[italic, weight, width] = mean * (width / 100), lower
             doc.addSourceDescriptor(
                 name=f"{weight}-{italic}-{width}",
                 font=f,
                 location={"Weight": weight, "Width": width, "Italic": italic},
             )
     for italic, weight in LOCATIONS:
-        base, lower = spaces[italic, weight]
-        for neighbor in [weight - 100, weight + 100]:
-            if (italic, neighbor) in spaces:
-                lower = np.maximum(lower, spaces[italic, neighbor][1] - 12)
-        pos = np.maximum(base, lower)
-        adjustments.extend([pos * factor for factor in (1, 0.8, 1.2)])
+        for width in widths:
+            base, lower = spaces[italic, weight, width]
+            for neighbor in [weight - 100, weight + 100]:
+                if (italic, neighbor, width) in spaces:
+                    limit = spaces[italic, neighbor, width][1] - 12 * (width / 100)
+                    lower = np.maximum(lower, limit)
+            adjustments.append(np.maximum(base, lower))
     print("Fitting variations", flush=True)
     vf, model, _ = varLib.build(doc, optimize=False)
     styles(vf)

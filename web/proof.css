@@ -37,7 +37,6 @@ button svg,a svg {width:18px;height:18px;fill:none;stroke:currentColor;stroke-wi
 #measure {position:absolute;visibility:hidden;white-space:pre;font-size:100px;left:0;top:0;overflow:hidden;width:1px;height:1px;pointer-events:none}
 .intro {padding:0 0 21px;gap:14px}
 .intro p {font-size:clamp(19px,1.65vw,26px);letter-spacing:-.036em;line-height:1.24;font-weight:530}
-.intro p span {color:var(--dim);font-weight:400}
 .tools {gap:22px;flex-shrink:0}
 .tools button,#reset,.text-link {min-height:42px;font-size:15px;letter-spacing:-.018em}
 .tools button,#reset {gap:8px;justify-content:flex-start}
@@ -97,7 +96,6 @@ footer {margin-top:56px;padding:18px 0;gap:12px;flex-wrap:wrap;color:#ccc9c0}
 footer .text-link {font-size:13px}
 @media(max-width:1050px) {
   #grid {grid-template-columns:repeat(8,minmax(0,1fr))}
-  .intro p span {display:block}
   #groups button {font-size:13px;padding:9px 11px}
 }
 @media(max-width:800px) {

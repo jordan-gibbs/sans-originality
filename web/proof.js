@@ -3,7 +3,7 @@
   const el = name => document.getElementById(name);
   const root = document.documentElement;
   const sample = el('sample'), measure = el('measure');
-  const samples = ['Sans Originality', 'Good enough.', 'Œuvre moyenne', 'Perfectly average', 'Déjà vu', 'Gg Ææ Œœ ß', '0123456789'];
+  const samples = ['Sans Originality', 'Ångström', 'Kůň', 'São Paulo', 'Déjà vu', 'Gg Ææ Œœ ß', '0123456789'];
   const axes = ['weight', 'width', 'italic'].map(el);
   let example = 0, selected = 71, group = 0;
   const groups = window.proofCharacters;

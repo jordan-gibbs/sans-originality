@@ -1,18 +1,16 @@
-Sans Originality 1.000
+Sans Originality 1.001
 
-For desktop apps with variable font support, install the TTF from Variable.
-It includes weight 100 to 900, width 80% to 120% and upright to italic.
+Desktop
+Install the variable TTF or one set of 18 static styles (TTF or OTF).
 
-For other desktop apps, choose either Static/OTF or Static/TTF. Each has
-the same 18 styles. Installing one set avoids duplicate menu entries.
+Web
+Copy Web/ and OFL.txt to your project. Link sans-originality.css and
+use font-family: "Sans Originality", sans-serif.
 
-For a website, copy the Web folder and OFL.txt to your project. Link
-the stylesheet and use font-family: "Sans Originality", sans-serif.
-Use font-weight and font-style as usual. For fractional italic settings,
-set font-variation-settings: "ital" 0.5.
+Weight 100–900. Width 80–120%. Italic 0–1.
 
-The font is free for personal and commercial use under the SIL Open
-Font License 1.1. Keep the license and notices with redistributed fonts.
+Free for personal and commercial use under the SIL Open Font License 1.1.
+Include OFL.txt when redistributing the font. The stylesheet uses MIT.
 
 https://jordangibbs.xyz/sans-originality/
 https://github.com/jordan-gibbs/sans-originality

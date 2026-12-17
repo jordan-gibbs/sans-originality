@@ -5,6 +5,7 @@ preserve the measured advance and put the measured inclination back afterwards.
 """
 
 from dataclasses import dataclass
+from unicodedata import normalize
 
 import numpy as np
 from fontTools.cu2qu.cu2qu import curves_to_quadratic
@@ -565,15 +566,156 @@ def numerator_one(m, c):
     ]
 
 
-def draw(masters, recipe):
+def draw(masters, recipe, *, counters=True):
     shapes = [recipe(m) for m in masters]
     curves = []
     for k, segments in enumerate(zip(*shapes, strict=True)):
-        coords, flags = quadratic(segments, k > 0)
+        coords, flags = quadratic(segments, counters and k > 0)
         for xy, m in zip(coords, masters):
             xy[:, 0] += m.slope * (xy[:, 1] - m.h / 2)
         curves.append((coords, flags))
     return curves
+
+
+RINGS = "ÅåŮů˚°"
+
+
+def ring(m, c):
+    # The lower edge on Å can disappear when the source rings meet the A.
+    # Take both radii from the three detached rings, with one shared center.
+    if c == "°":
+        x0, y0, x1, y1 = m.bounds(c)
+        a, b, r, t = m.bounds(c, 1)
+        x, y = (x0 + x1) / 2, (y0 + y1) / 2
+        outer = (x1 - x0 + y1 - y0) / 4.14
+        inner = (r - a + t - b) / 4.14
+    else:
+
+        def radius(i):
+            sizes = [m.bounds(ch, i) for ch in "åŮů"]
+            # The fitted quadratic handles sit outside the ink.
+            return np.mean([(r - left + t - b) / 4 for left, b, r, t in sizes]) * (
+                0.96 if i == 1 else 0.93
+            )
+
+        outer, inner = radius(1), radius(2)
+        left, b, r, t = m.bounds(c, 0 if c == "˚" else 1)
+        x = (left + r) / 2
+        if c == "˚":
+            y = (b + t) / 2
+        else:
+            base = normalize("NFD", c)[0]
+            if c == "Å":
+                a = m.plain(base)
+                x = a[a[:, 1] > m.h - 20, 0].mean()
+            y = m.bounds(base)[3] + max(39, 64 - 0.15 * m.s) + outer
+    return [oval(x - r, y - r, x + r, y + r, 0.55228475) for r in (outer, inner)]
+
+
+def place_ring(pair, slope, cap, width):
+    # Keep the mark circular even on slanted, compressed or expanded letters.
+    # Its center follows the same transform as the base.
+    y = (pair[:, 1].min() + pair[:, 1].max()) / 2
+    pair[:, 0] -= slope * (pair[:, 1] - y)
+    x = (pair[:, 0].min() + pair[:, 0].max()) / 2
+    pair[:, 0] += (x - slope * (y - cap / 2)) * (width / 100 - 1)
+
+
+def accent(m, c, kind, indices):
+    # Retain the position and size of the average. Corresponding diagonal
+    # strokes share level ends. Both halves of a caron meet at the same point.
+    boxes = sorted(m.bounds(c, i) for i in indices)
+    left, b, right, t = np.mean(boxes, axis=0)
+    w, h = right - left, t - b
+    mid = (left + right) / 2
+    if kind in "´`˝":
+        sign = -1 if kind == "`" else 1
+        bottom = w * np.clip(0.162 + 0.00183 * m.s, 0.218, 0.52)
+        top = w * np.clip(0.295 + 0.00223 * m.s, 0.33, 0.66)
+        if kind == "˝":
+            bottom, top = 0.96 * bottom, 0.97 * top
+        marks = []
+        for x0, _, x1, _ in boxes:
+            a = (x0 + x1) / 2 - sign * w / 2
+            z = a + sign * w
+            marks.append(poly((a, b), (a + sign * bottom, b), (z, t), (z - sign * top, t)))
+        return marks
+    if kind in "ˆˇ":
+        b, t = (b, t) if kind == "ˆ" else (t, b)
+        stroke = 14 + 0.625 * m.s
+        cap = 9 + 0.354 * m.s
+        notch = t + (b - t) * min(0.60, 0.19 + 0.00213 * m.s)
+        return [
+            poly(
+                (left, b),
+                (mid - cap, t),
+                (mid + cap, t),
+                (right, b),
+                (right - stroke, b),
+                (mid, notch),
+                (left + stroke, b),
+            )
+        ]
+    if kind == "˘":
+        # Draw concentric half-ellipses with horizontal terminals.
+        stem = 12 + 0.523 * m.s
+        bottom = b + 14 + 0.5 * m.u
+        p = Outline(left, t)
+        p.curve(left, t - 0.62 * h, mid - 0.302 * w, b, mid, b)
+        p.curve(mid + 0.302 * w, b, right, t - 0.62 * h, right, t)
+        a, z = left + stem, right - stem
+        p.line(z, t)
+        p.curve(z, t - 0.59 * (t - bottom), mid + 0.56 * (z - mid), bottom, mid, bottom)
+        p.curve(mid - 0.56 * (mid - a), bottom, a, t - 0.59 * (t - bottom), a, t)
+        return [p]
+    if kind == "˙":
+        # Use the dot of İ as the common reference, including Ġ and ġ.
+        x0, y0, x1, y1 = m.bounds("İ", 1)
+        dx, dy = 0.49 * (x1 - x0), 0.49 * (y1 - y0)
+        y = (y0 + y1) / 2 if c.isupper() else (b + t) / 2
+        return [oval(mid - dx, y - dy, mid + dx, y + dy, 0.775)]
+    raise ValueError(kind)
+
+
+def straight_stem(bank, masters, c):
+    # Retain the ogonek below the baseline, replace the wavy stem above it.
+    parts = list(split(bank[c]))
+    coords, flags = parts[0]
+    start, _, _, end = np.flatnonzero((coords[0, :, 1] >= -5) & np.asarray(flags, bool))
+    stem = draw(masters, lambda m: [i_stem(m, c)])[0]
+    parts[0] = (
+        np.concatenate((coords[:, :start], stem[0], coords[:, end + 1 :]), axis=1),
+        flags[:start] + stem[1] + flags[end + 1 :],
+    )
+    return join(parts)
+
+
+def i_stem(m, c):
+    left, _, right, t = m.bounds("I" if c == "Į" else "i")
+    return poly((left, 0), (left, t), (right, t), (right, 0))
+
+
+def refine_accents(bank, masters):
+    # Read all measurements before replacing any reference contours.
+    changes = {c: straight_stem(bank, masters, c) for c in "Įį"}
+    changes["Ï"] = join([next(split(bank["I"]))] + list(split(bank["Ï"]))[1:])
+    for c in RINGS:
+        base = [] if c in "˚°" else list(split(bank[normalize("NFD", c)[0]]))
+        changes[c] = join(base + draw(masters, lambda m: ring(m, c)))
+    kinds = dict(zip("\u0301\u0300\u030b\u0302\u030c\u0306\u0307", "´`˝ˆˇ˘˙"))
+    for c, glyph in bank.items():
+        kind = kinds.get(normalize("NFD", c)[-1], c)
+        if kind not in kinds.values() or c in "ďťĽľ":
+            continue
+        parts = list(split(glyph))
+        ids = [i for i, (xy, _) in enumerate(parts) if xy[0, :, 1].min() > 550]
+        assert len(ids) == (2 if kind == "˝" else 1), c
+        marks = draw(masters, lambda m: accent(m, c, kind, ids), counters=False)
+        for i, mark in zip(ids, marks, strict=True):
+            parts[i] = mark
+        changes[c] = join(parts)
+    bank.update(changes)
+    return "".join(changes)
 
 
 def correct(bank, panels, weights):
@@ -617,4 +759,5 @@ def correct(bank, panels, weights):
         "inherited": "ĞĠĢğġģ",
         "marks": marks,
         "numerators": fractions,
+        "accents": refine_accents(bank, masters),
     }

@@ -16,6 +16,7 @@ import numpy as np
 import shapely as shp
 import uharfbuzz as hb
 from geometry import Trace, area
+from optical import RINGS
 from spacing import clearance
 from variable import STEM, OUT, AXES, WEIGHTS
 
@@ -39,6 +40,21 @@ def open_face(path):
     return TTFont(path)
 
 
+def check_ring(paths):
+    # The final two contours share a center and must stay round at every width.
+    if len(paths) < 2:
+        return "missing ring"
+    outer, inner = paths[-2:]
+    center = (outer.min(axis=0) + outer.max(axis=0)) / 2
+    radii = [np.linalg.norm(p - center, axis=1) for p in (outer, inner)]
+    if any(np.ptp(r) > 4 for r in radii):
+        return "uneven ring"
+    if radii[0].min() - radii[1].max() < 30 or radii[1].min() < 65:
+        return "ring stroke or opening too small"
+    if len(paths) > 2 and outer[:, 1].min() - max(p[:, 1].max() for p in paths[:-2]) < 60:
+        return "ring too close to base"
+
+
 def check(item):
     path, w, d, it = item
     variable = open_face(path)
@@ -55,6 +71,10 @@ def check(item):
         t = Trace(gs)
         gs[name].draw(t)
         traces.append(t)
+        if chr(c) in RINGS:
+            problem = check_ring(t.paths)
+            if problem:
+                bad.append([chr(c), problem])
         advances.append(gs[name].width)
         if bool(t.paths) == chr(c).isspace() or gs[name].width <= 0:
             bad.append([chr(c), "coverage"])
@@ -96,7 +116,22 @@ def check(item):
     shaper = hb.Font(hb.Face(path.read_bytes()))
     shaper.set_variations(axis)
     errors = []
-    for sample in ["AVATAR", "Toffee", "Wavy", "Ça va?", "fí", "Wö", "[j", "Té", "A/V", "ÅV"]:
+    for sample in [
+        "AVATAR",
+        "Toffee",
+        "Wavy",
+        "Ça va?",
+        "fí",
+        "Wö",
+        "[j",
+        "Té",
+        "A/V",
+        "ÅV",
+        "Ångström",
+        "kůň",
+        "ÍÎÏĮ",
+        "ŮŐŰ",
+    ]:
         b = hb.Buffer()
         b.add_str(sample)
         b.guess_segment_properties()

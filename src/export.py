@@ -13,11 +13,10 @@ from fontTools.varLib.instancer import instantiateVariableFont, OverlapMode
 from PIL import ImageFont
 import uharfbuzz as hb
 
-from variable import FAMILY, TRAITS, OUT, STEM
+from variable import FAMILY, TRAITS, OUT, STEM, VERSION
 from sources import ROOT
 
 DIST = ROOT / "dist"
-VERSION = "1.000"
 
 
 def named(vf, weight, italic, slope):
@@ -98,6 +97,8 @@ def check(data, base, ps, italic, weight, kind):
     assert "fvar" not in ff and "GPOS" in ff
     assert ("CFF " if kind == "otf" else "glyf") in ff
     assert ff["name"].getDebugName(6) == ps
+    assert ff["name"].getDebugName(5) == "Version " + VERSION
+    assert abs(ff["head"].fontRevision - float(VERSION)) < 0.00001
     assert ff["name"].getDebugName(16) == FAMILY
     assert ff["OS/2"].usWeightClass == weight
     assert ff["OS/2"].fsSelection & 1 == italic
@@ -109,7 +110,7 @@ def check(data, base, ps, italic, weight, kind):
             assert font.getmask(chr(ch)).getbbox(), (ps, chr(ch))
     hbfont = hb.Font(hb.Face(data))
     buf = hb.Buffer()
-    buf.add_str("AVG To Gg Œuvre, Straße, Æsir. ½")
+    buf.add_str("AVG To Gg Œuvre, Straße, Æsir. ½ Åå Ůů Įį Őő Čč")
     buf.guess_segment_properties()
     hb.shape(hbfont, buf)
     assert all(g.codepoint for g in buf.glyph_infos)
@@ -156,6 +157,7 @@ def run():
             "Variable/" + STEM + ".ttf": (OUT / (STEM + ".ttf")).read_bytes(),
             "Web/" + STEM + ".woff2": (OUT / (STEM + ".woff2")).read_bytes(),
             "Web/sans-originality.css": (OUT / "sans-originality.css").read_bytes(),
+            "Web/LICENSE": (ROOT / "LICENSE").read_bytes(),
             "SansOriginality-Specimen.pdf": (
                 ROOT / "proofs" / "SansOriginality-Specimen.pdf"
             ).read_bytes(),
